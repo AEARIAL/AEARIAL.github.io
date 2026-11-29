@@ -1,0 +1,702 @@
+{
+  "release": "06e8d0b",
+  "sourceCommit": "06e8d0b7b0a80d04a97d7351713ae46023e3a98a",
+  "date": "2026-11-29",
+  "workerVersion": "8a4a0ceb-b1e7-4a8a-994e-147c44d4edd2",
+  "backend": "https://key-or-trap.aerial593285104138434358439.workers.dev",
+  "manualRemoved": true,
+  "files": {
+    "guide/assets/altar_cards.png": {
+      "bytes": 221307,
+      "sha256": "ab140a0a1e3ea7b97d3bb3fa47b5409d0ad35158f15c2911b900bfba34b3204b"
+    },
+    "guide/assets/altar_combo.png": {
+      "bytes": 275297,
+      "sha256": "468f12b3b886de137181ab50fefa0966ab19218192af2ceebec8b11c2a0ec989"
+    },
+    "guide/assets/altar_offer.png": {
+      "bytes": 171029,
+      "sha256": "0b7cd547ea295301e2efa6bb66a397515dfea3191845021d598e1a725a0f924f"
+    },
+    "guide/assets/board.png": {
+      "bytes": 272951,
+      "sha256": "e3ff07b099d395e5c434248f6611f9c8f0b8b18ca894e85add6b5058e963cd60"
+    },
+    "guide/assets/character.png": {
+      "bytes": 199194,
+      "sha256": "b3735b4e2811534fb1a87b62bee25a2652d54bf4136519368523800214d9dca5"
+    },
+    "guide/assets/dice_order.png": {
+      "bytes": 143741,
+      "sha256": "dc74c729d51c1559fd1ff48d3c97558131a60aa75fa6e20e7511bd7f5bb01c02"
+    },
+    "guide/assets/event.png": {
+      "bytes": 106998,
+      "sha256": "36ff81e1ac7b828df585a8be236f34457c6d8cdde92ada6ef069402aa9cceeed"
+    },
+    "guide/assets/extra_actions.png": {
+      "bytes": 290971,
+      "sha256": "3b208ff538af926586ff0d794d8bb9bea7745124cd9d16a7fd105e841a18d838"
+    },
+    "guide/assets/guide.woff2": {
+      "bytes": 91736,
+      "sha256": "21e5a99346bc6805c2a4d0132e2a12d8da7894b585bcdc07ab80780b68377713"
+    },
+    "guide/assets/hud.png": {
+      "bytes": 272870,
+      "sha256": "818389187c60b4791585bf7379047a9e1aa234a2ec8d4c8797f5087e75c10705"
+    },
+    "guide/assets/jobs.png": {
+      "bytes": 235930,
+      "sha256": "c0db08aea8951c9f71f9f990ed2fd513aa12f02fe16b5bfd53d8ef469c364a5c"
+    },
+    "guide/assets/keys.png": {
+      "bytes": 416588,
+      "sha256": "bc24bcdd2ab10399a77b0e2a0e70c59f77eb75f0cce9192b192bbf92716ba4a4"
+    },
+    "guide/assets/menu.png": {
+      "bytes": 102025,
+      "sha256": "0d1230b8eaa9dec6dc1f1f2e32e6a6e81fb4d3d8597d95d2d86244cae65f1d98"
+    },
+    "guide/assets/OFL.txt": {
+      "bytes": 4408,
+      "sha256": "e753d7155d53c747d037a445e584c8ecfca6dd79846db610417e282a736b28bc"
+    },
+    "guide/assets/reservation.png": {
+      "bytes": 449319,
+      "sha256": "a9a4c59e96a504996fa2fe9ba9ae222547cbb15c71c08684287b77ae3ef89c9d"
+    },
+    "guide/assets/reservation_cancel.png": {
+      "bytes": 263372,
+      "sha256": "52b77c92ecbb058428b6f182c7d5c5a76f2a5101f971cc29d5fe48f949ba9966"
+    },
+    "guide/assets/shared_city.png": {
+      "bytes": 201274,
+      "sha256": "0817c878da99d8e585eac2109c9d02b444f5712855d5709474b08c56eac64997"
+    },
+    "guide/assets/shared_turn.png": {
+      "bytes": 210731,
+      "sha256": "268b61f1a9e34f38a493479eb672e3d3f5be088011cb8ba376c412941ecf5ecf"
+    },
+    "guide/assets/single_gamble.png": {
+      "bytes": 231754,
+      "sha256": "4f0e7e37ce6d7ab5c776c44a93ce51995181235cff38303a8182390d19202682"
+    },
+    "guide/assets/stance.png": {
+      "bytes": 271981,
+      "sha256": "3ba7ed50c6253c1a6c31097a7da39ff4bcd7dd280088807fb3d738e1f19331e1"
+    },
+    "guide/assets/target.png": {
+      "bytes": 438169,
+      "sha256": "6dc5cae0427b1d3784fd360c1727fb178c56c5bc4d31f2576e40c679435edaef"
+    },
+    "guide/assets/traps.png": {
+      "bytes": 426104,
+      "sha256": "216dd051a3b25cf24821203d03408d0de31a516bdd16608f16855eac3cbe4ea1"
+    },
+    "guide/guide-data.json": {
+      "bytes": 24253,
+      "sha256": "2a9eb194bcb9a94e1d22919f7c31e209f5bd4dc059c7ac3f104f419de10190aa"
+    },
+    "guide/guide.css": {
+      "bytes": 8915,
+      "sha256": "28949fd7f4ea0a7f60ec7c91a75c10ad6e4bfb6c3c3fc33eb8a020cc13fcac4b"
+    },
+    "guide/guide.js": {
+      "bytes": 17686,
+      "sha256": "50f95ecde4c2ffdac489b906911aaab4defae13716181ee377630f28c9aad184"
+    },
+    "guide/index.html": {
+      "bytes": 8591,
+      "sha256": "da28e27e165c5fe3617b409dd78e9bb843a05be2c5c385d8e7b2bca953c52b45"
+    },
+    "index.html": {
+      "bytes": 28528,
+      "sha256": "51546f0945df4a2b5cab1eb132a07623de6cc15792d047012fc1193a934a8836"
+    },
+    "kot-06e8d0b.apple-touch-icon.png": {
+      "bytes": 11944,
+      "sha256": "01d4f63e525941e06ce74f5187dad030d20a8d52a07ce365ae4e94af97a3b1f5"
+    },
+    "kot-06e8d0b.audio.position.worklet.js": {
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    "kot-06e8d0b.audio.worklet.js": {
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "kot-06e8d0b.icon.png": {
+      "bytes": 5700,
+      "sha256": "ad3c35ad0facf487c618204bd98db543034fc95224eadc7f08c7a9ff38d5b3b5"
+    },
+    "kot-06e8d0b.js": {
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    "kot-06e8d0b.pack.json": {
+      "bytes": 602,
+      "sha256": "d6239bda90428158c3ce7e2833213ee23d5eb669aa53deeef4710ce7821f4846"
+    },
+    "kot-06e8d0b.pck.part0": {
+      "bytes": 50331648,
+      "sha256": "a8af4f4f1319c778deeac2253e1bcc484b6a3d7e4c5a8b778d8f9cbdab60249c"
+    },
+    "kot-06e8d0b.pck.part1": {
+      "bytes": 50331648,
+      "sha256": "f4857b0ef9e5f217bcd31e96fbdb882e135cdb35d83da82de280580b697d2ef8"
+    },
+    "kot-06e8d0b.pck.part2": {
+      "bytes": 48400188,
+      "sha256": "4206325ad16eaef1f9be5d8048219078a0bd8b030287e8f719beca53350390e2"
+    },
+    "kot-06e8d0b.png": {
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    "kot-06e8d0b.wasm": {
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    "screen-gallery/architect.webp": {
+      "bytes": 192152,
+      "sha256": "70dc37ed7064d6edfc5f63adf2b869b355e6997d89a51238ac4216e08af936b6"
+    },
+    "screen-gallery/build-washer-confirm.webp": {
+      "bytes": 142636,
+      "sha256": "52e66b64de8c37fd1f705c8fa8f53b35be30b5db7b549d93230755fe5fe93ef0"
+    },
+    "screen-gallery/build.webp": {
+      "bytes": 134104,
+      "sha256": "c940f1bcaa85c055106178854b3c7e8cbcf5879aa476e1b38d12e55bb6579b5f"
+    },
+    "screen-gallery/chanceFate.webp": {
+      "bytes": 61420,
+      "sha256": "bb92c992d67688fb42d5cc9daf770523ac532055c5b9fb67cb9ff1bb687f9f60"
+    },
+    "screen-gallery/character-alchemy.webp": {
+      "bytes": 100120,
+      "sha256": "4f228cb579db8673009ba9978eb0b0619f4a7e85959a863cee60f1411e504e80"
+    },
+    "screen-gallery/character-passive.webp": {
+      "bytes": 88932,
+      "sha256": "6f73651f4488ada75480a32701d512e2fd81fc6533656496e3a7f116a7bf182d"
+    },
+    "screen-gallery/character-relocate.webp": {
+      "bytes": 86546,
+      "sha256": "36dce3020b9bcfe1645f44680c488a9538572ecf86b218e775bf83bcf3480b43"
+    },
+    "screen-gallery/character.webp": {
+      "bytes": 85798,
+      "sha256": "4f849518e7f72a8000b363b1d1be9a9a4e4a2ca526035984074cc13193181787"
+    },
+    "screen-gallery/city-sale.webp": {
+      "bytes": 67262,
+      "sha256": "2beb524a2eba60300bdb7ede488b55624381ae9f991e0a0f5671c51df0dbb1e9"
+    },
+    "screen-gallery/city.webp": {
+      "bytes": 78438,
+      "sha256": "5266e25fb9155ead958ec53986725ce0c9e77d6d545223a3fab5cf859b31f35e"
+    },
+    "screen-gallery/controls.webp": {
+      "bytes": 120176,
+      "sha256": "32b8133469b3244e3b8611c23bc6b2190450d67e4ed0066209be98f5fd9c172d"
+    },
+    "screen-gallery/decks.webp": {
+      "bytes": 77588,
+      "sha256": "f7365054ecb4cec8e60ccd0a8a0597a0cc73bec8f7055ed5b503d5a474d3ebee"
+    },
+    "screen-gallery/dice_order.webp": {
+      "bytes": 48828,
+      "sha256": "73c5b1bb32506d5125f82c3fda208c310472b0b4e75e9a267c9dffe92a356def"
+    },
+    "screen-gallery/facilities.webp": {
+      "bytes": 112134,
+      "sha256": "cbf4b81dbe04c10583849ab646934de25ef8c1e8a355bfe2866bcb610eb78c3c"
+    },
+    "screen-gallery/flowers.webp": {
+      "bytes": 119598,
+      "sha256": "6f367e96b9c94dafd428199fbae56af56601d9545bb0528d7e894019ae1aca91"
+    },
+    "screen-gallery/gamble-result.webp": {
+      "bytes": 97538,
+      "sha256": "2fb593d18cc3b47cb9a06646c4ef0a6f4204e962b096ed1ea9042d984d161ff8"
+    },
+    "screen-gallery/glossary.webp": {
+      "bytes": 146660,
+      "sha256": "b1557d423965551a8fdd80c6664bb3370e711a01c8f9284aeec6994d24ee6cfc"
+    },
+    "screen-gallery/guild-first.webp": {
+      "bytes": 126364,
+      "sha256": "ecc05892cd95a1102f3b512c893128d7e9199aabb06f2ffeccc24df781bbec2e"
+    },
+    "screen-gallery/index.html": {
+      "bytes": 19689,
+      "sha256": "afefc787eb9c5ef004c43345d09da7f8569825d75065358f7c928dcfa7b7a767"
+    },
+    "screen-gallery/journey-inline-review.webp": {
+      "bytes": 216414,
+      "sha256": "9384e00ca690c2e4c2592ab124572959703cfc916176e9f1461cf9a34df075b7"
+    },
+    "screen-gallery/known-traps-board.webp": {
+      "bytes": 118840,
+      "sha256": "e13e47cf9d1b2570318d72bf6b650a75ea505428731408b9afc1ae7b4c2bac25"
+    },
+    "screen-gallery/large-comparison-key.webp": {
+      "bytes": 165682,
+      "sha256": "938e4e6e55274f5193c0942f919e38accf500d45f2ff12cd49ae88569f9b92a8"
+    },
+    "screen-gallery/large-comparison-trap.webp": {
+      "bytes": 205150,
+      "sha256": "279992cbf42991fca5b8bd613e049730c53700a52765790bc88b27c6a8f11df9"
+    },
+    "screen-gallery/loan-insufficient.webp": {
+      "bytes": 133710,
+      "sha256": "dc3e142a5936e596be5e40af4712e59f6d8d9f6fe80ef4b08f5c8b2b4e8ac4e3"
+    },
+    "screen-gallery/menu.webp": {
+      "bytes": 72444,
+      "sha256": "292aa0ea6bdd506761327d364bb90f0b8329cacfb9e15d0bc944077628cc52d8"
+    },
+    "screen-gallery/mobile-vendor.webp": {
+      "bytes": 119870,
+      "sha256": "ad648fca2127cbcb6571d7a64fb9a95155a10af86e26f2f459aa2f6639db19e8"
+    },
+    "screen-gallery/movement-sidebar.webp": {
+      "bytes": 165282,
+      "sha256": "405645eac7ad2a886da78ccfa51e837ee2f97b315fa1fee2eb754c48c0c4dd40"
+    },
+    "screen-gallery/notice-acquisition.webp": {
+      "bytes": 77390,
+      "sha256": "b3b0e4bf25052fc9a4043d8de8e8486ffabb2f0635d0cc911ac4f0604d275df4"
+    },
+    "screen-gallery/notice-conflict.webp": {
+      "bytes": 79822,
+      "sha256": "66f71bdb294f1dec36b2c7e0ef50f559bfd7cec16c58c2184c57515a93829561"
+    },
+    "screen-gallery/notice-defense.webp": {
+      "bytes": 91846,
+      "sha256": "01fdf8136da7a427034c856057a7def07070ecc8119515b51764b47030efa71e"
+    },
+    "screen-gallery/notice-draw.webp": {
+      "bytes": 64618,
+      "sha256": "49a0abb6763245223c4da670257ae2b2240afc2f6baefdb57c2bdf36af063bc1"
+    },
+    "screen-gallery/notice-fall.webp": {
+      "bytes": 70988,
+      "sha256": "c730b0c2b25daf09320d730e7d923061409f2a57530097a6f43d9ecc184bca1b"
+    },
+    "screen-gallery/notice-keyUsed.webp": {
+      "bytes": 69406,
+      "sha256": "d721c52005fd59c19c9b8cda656008cff0b9fb2cb9bfefa94ac1a3b336bc35e7"
+    },
+    "screen-gallery/notice-trapPlaced.webp": {
+      "bytes": 64582,
+      "sha256": "5cae86cbc36302f2b0604f8da03dc9a34abb2910e644c0006835f8153f1291f6"
+    },
+    "screen-gallery/observer-shop.webp": {
+      "bytes": 117278,
+      "sha256": "39fe40d6e1cb7c72b9dd5bf34a1a68b07d2cc0c28eeaa921d702157799b6f824"
+    },
+    "screen-gallery/opening-board.webp": {
+      "bytes": 130148,
+      "sha256": "d2a729935f1c6b192618e1f5821079cd7ea457a943fd799ad9e0be4af0141322"
+    },
+    "screen-gallery/opening-create.webp": {
+      "bytes": 63050,
+      "sha256": "1f2f3c9ad68a77a812a70a5f3ecb24836164d4758f0eb40ca036b52130e4593b"
+    },
+    "screen-gallery/opening-join.webp": {
+      "bytes": 65720,
+      "sha256": "e7b12ea84bbc272c8c0aff2d65c2924ebb8db0fc07f5748132d0e3230ae26d63"
+    },
+    "screen-gallery/opening-lobby-five.webp": {
+      "bytes": 62692,
+      "sha256": "ad08659017360503aee36cb7681d330e5c6fcdfda64b96305bf68334c48423af"
+    },
+    "screen-gallery/opening-modes.webp": {
+      "bytes": 56124,
+      "sha256": "8ab9fe36fce092760850b80783ad03623439d53a99ed2b83cea5271017372aa9"
+    },
+    "screen-gallery/opening-name.webp": {
+      "bytes": 56150,
+      "sha256": "3340008645490254295e17f0f3f5ad4a4ff88a143d998da778c1dea4109f39db"
+    },
+    "screen-gallery/opening-single.webp": {
+      "bytes": 78868,
+      "sha256": "dedfb709d318337c0cf928e30e09f5675eb786a46ffc91c008c4cd7f86adc9fc"
+    },
+    "screen-gallery/play-history.webp": {
+      "bytes": 108474,
+      "sha256": "31b81d8fb401ef4ae953d3d648de99be63270f6079ab1530e042a801db609c23"
+    },
+    "screen-gallery/play-plan-three.webp": {
+      "bytes": 185734,
+      "sha256": "de355f8cd00c151e275a5710dacaa1b36179f3f3982a947f3165bb8f6e3f2ff1"
+    },
+    "screen-gallery/players.webp": {
+      "bytes": 96454,
+      "sha256": "bee03f8bf9a7d0e8e1f38a8d5dd37e2d94906d3ca923f742b459f3038195fe32"
+    },
+    "screen-gallery/quest-journal.webp": {
+      "bytes": 99142,
+      "sha256": "ea8366bc5df09607d68e3c1af27357f14edddb336d266cf54f52b5b16b3bed6d"
+    },
+    "screen-gallery/quest-rewards-single.webp": {
+      "bytes": 149568,
+      "sha256": "42038cd7a900515e921ecdc007c7b796e2905ea48b446a3bc5906e85b928efbf"
+    },
+    "screen-gallery/random-key-trap.webp": {
+      "bytes": 166560,
+      "sha256": "2ac8315c1112037f021784265a13bf9ae8fc12a75b1da73fc6088729f21e2423"
+    },
+    "screen-gallery/relic.webp": {
+      "bytes": 103336,
+      "sha256": "c63d997f9e4db8f624a038068c4663f0b3d89c9b403780ab708e82542c5ebbb7"
+    },
+    "screen-gallery/relics.webp": {
+      "bytes": 155260,
+      "sha256": "d2306c6050626dc4a57da67cd9b5d25e32f742c6423b908a71ccff45dd9e57cb"
+    },
+    "screen-gallery/result-draw.webp": {
+      "bytes": 76270,
+      "sha256": "45e02a82cfd6b5c1fd9b7ce77591e2780f746128792e968864c3e9b6494cb703"
+    },
+    "screen-gallery/result-shared.webp": {
+      "bytes": 84756,
+      "sha256": "85f519e421f38daa5ba2867a2bf72094b6b6a552decc21522a1c5018d172f6d4"
+    },
+    "screen-gallery/result-single.webp": {
+      "bytes": 92200,
+      "sha256": "8d3b2cc0f575e3e6b97edf0467c6df936b9065c16bac82d675aba8607383172a"
+    },
+    "screen-gallery/ritual-placed.webp": {
+      "bytes": 78082,
+      "sha256": "f2c6c025a8aea15da31f355f7694009f69599f9bbf8e105b9292b9a51b7296c4"
+    },
+    "screen-gallery/roulette-table-reservation.webp": {
+      "bytes": 95774,
+      "sha256": "ed1203ea6a0a2f76a9699f2b88638e04424662f1ebd96f6a979d3007908fcb86"
+    },
+    "screen-gallery/shared_turn.webp": {
+      "bytes": 104728,
+      "sha256": "868c75af3d13765cb3a26ab4c40606ce1a232e65c5c51941715868c65d28a0fd"
+    },
+    "screen-gallery/shop.webp": {
+      "bytes": 116268,
+      "sha256": "2a1efdd2b5ea11dd78aaa93d02a1f2ee65be312acf9dfa196d33a843a622bb0b"
+    },
+    "screen-gallery/single-gamble-input.webp": {
+      "bytes": 95002,
+      "sha256": "350f8e03e2b6dceb6011c22a83dae5f4b4092afe31f42e467702884f73686a10"
+    },
+    "screen-gallery/single-roulette-result.webp": {
+      "bytes": 58856,
+      "sha256": "abc0078d043c299aa7a5ce79f468662a270eca874609dc7c14106dc9d42ab0a2"
+    },
+    "screen-gallery/site-slots-placement.webp": {
+      "bytes": 133720,
+      "sha256": "11bc35fc15c0c93bf364f7e0eb9acdf0b49448f3abd5dbab8080414124d801bb"
+    },
+    "screen-gallery/skill-picks.webp": {
+      "bytes": 100214,
+      "sha256": "d54cac1a45d0dc2c3125f964d024ba0a0713c73dab74c50f8eedb5e19777b88c"
+    },
+    "screen-gallery/sound.webp": {
+      "bytes": 99590,
+      "sha256": "75dbfad2d9c0f9cfbe6945a114e94e5e2f56de63a1e98f134e36e33bc67a36a2"
+    },
+    "screen-gallery/stances.webp": {
+      "bytes": 123854,
+      "sha256": "13d03097f0eb049a676121319520ea8bacbfdf36a1b92edb83e211ea332cc536"
+    },
+    "screen-gallery/supply.webp": {
+      "bytes": 112500,
+      "sha256": "f21d5f4259a568f0a711874fb28d510f67acfc8150574b209029613cada0c8a8"
+    },
+    "screen-gallery/tactical-change.webp": {
+      "bytes": 190298,
+      "sha256": "103c960adcc057403c7b6d2b99f99b05541595ec96cf7f3b5c29f11b6c23743a"
+    },
+    "screen-gallery/tactical-dock.webp": {
+      "bytes": 207506,
+      "sha256": "373e0459d500558ff3ce37a6c90aa02f80846dafd2db44f26f6b57401e26a6ac"
+    },
+    "screen-gallery/tactical-traps.webp": {
+      "bytes": 198416,
+      "sha256": "ae6b4dfd226c663a80b63c01e3b260c3c866943879935627f9c6c4efc49d5bfd"
+    },
+    "screen-gallery/tarot-pick.webp": {
+      "bytes": 106528,
+      "sha256": "ea77fa073d60a3ff26e664e6be98185a4fb827dae2df1d800252e7be9a5fa297"
+    },
+    "screen-gallery/thumbs/architect.webp": {
+      "bytes": 18670,
+      "sha256": "998e177693bfeba4594e71284f2977fb253dcfb6b2d02479a1248151998267fb"
+    },
+    "screen-gallery/thumbs/build-washer-confirm.webp": {
+      "bytes": 12942,
+      "sha256": "7bd307b4b095a20f326a9bc5911c20f3498070e1759232adb0274a3357dbb9ea"
+    },
+    "screen-gallery/thumbs/build.webp": {
+      "bytes": 13554,
+      "sha256": "e0780df9badac85825bf754fe4f50429d9fc3efdadf8f59c89f4c5262bda60d4"
+    },
+    "screen-gallery/thumbs/chanceFate.webp": {
+      "bytes": 6110,
+      "sha256": "05f24afa89f4f7394bbb884a5fc54f02c6cf0c1c0b0fce0887363340d1dbbd1a"
+    },
+    "screen-gallery/thumbs/character-alchemy.webp": {
+      "bytes": 11688,
+      "sha256": "aef5928cb7acbd4a87a0ce0e49e7c16dc942580d526a0aa574a0973067ffc722"
+    },
+    "screen-gallery/thumbs/character-passive.webp": {
+      "bytes": 9954,
+      "sha256": "30b1772ebfddd999741228bc3ace6ab69a5f4bd55ca1318f5c72bc7db63c5701"
+    },
+    "screen-gallery/thumbs/character-relocate.webp": {
+      "bytes": 10062,
+      "sha256": "471c3b04b2a86562ec887f146ef9d55697f7b0fbd85a45d4d4814a252bccb575"
+    },
+    "screen-gallery/thumbs/character.webp": {
+      "bytes": 10070,
+      "sha256": "fd2932433aad9ab2bfd6e811d677019543161c462a5815e91609c9ec9d710f7d"
+    },
+    "screen-gallery/thumbs/city-sale.webp": {
+      "bytes": 7162,
+      "sha256": "c26a7b59d946e3cccd26cf09bb56d04b9f130191e5f6f3ee93ad244f97f21196"
+    },
+    "screen-gallery/thumbs/city.webp": {
+      "bytes": 7836,
+      "sha256": "e9fdc94683a69fb33465994618accd2cf9d7d8e73ee0e5e6a25007e1944156f9"
+    },
+    "screen-gallery/thumbs/controls.webp": {
+      "bytes": 13386,
+      "sha256": "3ccc41d31b6a6ded2e54854fcf7ecd9b9b3c5ba038cb44a4199711ddb15c143a"
+    },
+    "screen-gallery/thumbs/decks.webp": {
+      "bytes": 8184,
+      "sha256": "a664e4cdf5d79f1e16e23f2b9ed63a8290126c4f04a105905d33a9c8239d42c0"
+    },
+    "screen-gallery/thumbs/dice_order.webp": {
+      "bytes": 4112,
+      "sha256": "64ba933f8332cad1adbcd99c1ff83be8995623550bdcacebb603ea17ef0bfe0a"
+    },
+    "screen-gallery/thumbs/facilities.webp": {
+      "bytes": 12508,
+      "sha256": "31b9c48a981c59a6de8e45e6c90ef851eeac8c3ae5c58b048d386240b328767e"
+    },
+    "screen-gallery/thumbs/flowers.webp": {
+      "bytes": 12538,
+      "sha256": "f8900faee9cd3202723df1afe047b93829c73aaee92d3b3bb16cf4606d17e931"
+    },
+    "screen-gallery/thumbs/gamble-result.webp": {
+      "bytes": 10266,
+      "sha256": "8a648fc8417b05f2b0940a3770f9624238ef41b3d2ea3ba070d1dd79c9e924b2"
+    },
+    "screen-gallery/thumbs/glossary.webp": {
+      "bytes": 13684,
+      "sha256": "2f1ec1680096f92a50ac9e66be4f079994847547642ae0ed3a21967d20feae1d"
+    },
+    "screen-gallery/thumbs/guild-first.webp": {
+      "bytes": 11678,
+      "sha256": "1e6030a1e69500cc047f4373e7847e785a68a1a5e4af2089ec25f04e2711a16e"
+    },
+    "screen-gallery/thumbs/journey-inline-review.webp": {
+      "bytes": 22528,
+      "sha256": "434cfb636cd8332831d5c7f01903cb149de39a4c531ffe39ba59e3479d1a5c54"
+    },
+    "screen-gallery/thumbs/known-traps-board.webp": {
+      "bytes": 12930,
+      "sha256": "1e5c9b99670b1a428132d6f06de338e48052f16cd49f9710a2074c419ced422e"
+    },
+    "screen-gallery/thumbs/large-comparison-key.webp": {
+      "bytes": 15324,
+      "sha256": "c51fffcc8be2c2760785816e5dc95b76cc34172fa033131cf27fca69cfc199ad"
+    },
+    "screen-gallery/thumbs/large-comparison-trap.webp": {
+      "bytes": 18604,
+      "sha256": "e74e932d8498e9b672032f0852d92b21338fa6ca98c49e63f5ba045def102fcc"
+    },
+    "screen-gallery/thumbs/loan-insufficient.webp": {
+      "bytes": 12962,
+      "sha256": "029ad31760b04c8849c81dbfd3e9cb05e9cf09060d5d0c6d40c43a0a413363e8"
+    },
+    "screen-gallery/thumbs/menu.webp": {
+      "bytes": 6050,
+      "sha256": "7a8b23a7504a0b8b164820e50741c4c58d32d346a693da943eee296970b3b3f0"
+    },
+    "screen-gallery/thumbs/mobile-vendor.webp": {
+      "bytes": 14908,
+      "sha256": "c2c33423b0a3343ebd61565c712dd301cfcfa9128174967f316ec9f7085d5a42"
+    },
+    "screen-gallery/thumbs/movement-sidebar.webp": {
+      "bytes": 18176,
+      "sha256": "0e6111293f4c72163a133a253ea1c445100ce8295ade20f542ec8a1a457e195e"
+    },
+    "screen-gallery/thumbs/notice-acquisition.webp": {
+      "bytes": 7246,
+      "sha256": "b0224962886b196e8101a4e8d9312c954d6e8e04f88adbab10255b44b225a75b"
+    },
+    "screen-gallery/thumbs/notice-conflict.webp": {
+      "bytes": 7464,
+      "sha256": "f306b1dd93d231e0a33005c12faaa5fd7a7ee0fb6fcc82500e76bb772f34d535"
+    },
+    "screen-gallery/thumbs/notice-defense.webp": {
+      "bytes": 8264,
+      "sha256": "1a88e8cd14e0921098fcdeb1390a6453918ed18d2e501757a89a1242f597fe5e"
+    },
+    "screen-gallery/thumbs/notice-draw.webp": {
+      "bytes": 6536,
+      "sha256": "a61c3bc05b032407e6d239140cb4d401a65585dc46c79cef82dfb64b1af01a79"
+    },
+    "screen-gallery/thumbs/notice-fall.webp": {
+      "bytes": 6960,
+      "sha256": "7b01b598437192bbc3992949bc8f3f10430b0dbd58cd9a7019c9d8142c6b7861"
+    },
+    "screen-gallery/thumbs/notice-keyUsed.webp": {
+      "bytes": 6424,
+      "sha256": "85e51e5a62d0172e3f96ff392c38716f7a137d7cd39574ec5dae6caed8a83dee"
+    },
+    "screen-gallery/thumbs/notice-trapPlaced.webp": {
+      "bytes": 5862,
+      "sha256": "3a73bf982a16da550800f45c592430d55d7440b99d4dfa01355aa8067e09d25d"
+    },
+    "screen-gallery/thumbs/observer-shop.webp": {
+      "bytes": 14642,
+      "sha256": "29b281fc62e88c68f0f24b742badcdebcc5ad50467f23c8d8d2c439448696436"
+    },
+    "screen-gallery/thumbs/opening-board.webp": {
+      "bytes": 14006,
+      "sha256": "4d8f641e9c3a80bd9019ba36cc05b432ba76bc8bd2a481ce2579b828cb3dc3db"
+    },
+    "screen-gallery/thumbs/opening-create.webp": {
+      "bytes": 6326,
+      "sha256": "cb171bd87653c9e1f2b0a91c32f1f0e144a830eb74b396bc3ed0aa8ef6933b11"
+    },
+    "screen-gallery/thumbs/opening-join.webp": {
+      "bytes": 6720,
+      "sha256": "43a50d556b7b67cb6ef0b80563a14d06e753bbab46097dd944fe2bed30135532"
+    },
+    "screen-gallery/thumbs/opening-lobby-five.webp": {
+      "bytes": 6044,
+      "sha256": "2ac4ad6ad7d1b58eb8e66e181e016333f1e27b8cd8313d74554f751d2e4512d8"
+    },
+    "screen-gallery/thumbs/opening-modes.webp": {
+      "bytes": 5918,
+      "sha256": "4d1972695bd9fb65c335b795f7d6c79252518fd866e51408bbbdd88252fccfe2"
+    },
+    "screen-gallery/thumbs/opening-name.webp": {
+      "bytes": 5824,
+      "sha256": "86279f8e98ee17cfe1037ea3a125f25bdb63eeabb5302ffb5925ddfd46358c79"
+    },
+    "screen-gallery/thumbs/opening-single.webp": {
+      "bytes": 7992,
+      "sha256": "baeaa289e090c2672de3a0231fe607118ea3fc026a009d9d9e723ed3a000cdd2"
+    },
+    "screen-gallery/thumbs/play-history.webp": {
+      "bytes": 10474,
+      "sha256": "3ecdb503c63fd7e18b9ba5a2e6e6af8f8d280c5d712a38da35d6d98bb15d88a5"
+    },
+    "screen-gallery/thumbs/play-plan-three.webp": {
+      "bytes": 20714,
+      "sha256": "dcae26108702b23f4cb8b8f5e2928c6dd892cceced1e36bb92a920c6e4969d23"
+    },
+    "screen-gallery/thumbs/players.webp": {
+      "bytes": 9770,
+      "sha256": "808cc349181fb3aab9754e215ae60c44d1d793def39ff145c396609082da2844"
+    },
+    "screen-gallery/thumbs/quest-journal.webp": {
+      "bytes": 8904,
+      "sha256": "be0c64368ccdaf03c492b13472e0421f924da7c478fe157164fb5dfb14e5a5fd"
+    },
+    "screen-gallery/thumbs/quest-rewards-single.webp": {
+      "bytes": 14110,
+      "sha256": "660f6f40b47988bffb855cf71ab62705afd7db187eb62db9cc9c2d09687e8a21"
+    },
+    "screen-gallery/thumbs/random-key-trap.webp": {
+      "bytes": 17312,
+      "sha256": "cb0f1c2976c7511b09b0878c7990ede33c63d28fca1f54fb02a9a61e5109d109"
+    },
+    "screen-gallery/thumbs/relic.webp": {
+      "bytes": 12916,
+      "sha256": "4747f9c359d8df9bfc9a5fd060d581ba8f9549114e5bba564d9148d8138d6a09"
+    },
+    "screen-gallery/thumbs/relics.webp": {
+      "bytes": 11736,
+      "sha256": "b3bcc2be65543939f5221e29645d41a768836c3de5cca273bba63622708d2378"
+    },
+    "screen-gallery/thumbs/result-draw.webp": {
+      "bytes": 7702,
+      "sha256": "1fe5624706ce7c93743687565ecebf9f55464d71b8df8cc91badb60df135c883"
+    },
+    "screen-gallery/thumbs/result-shared.webp": {
+      "bytes": 8324,
+      "sha256": "3d6f2ec69e3276bb7fa2bd1a9a6753633c6d651c952e10bc62fdbf6e34fb6cab"
+    },
+    "screen-gallery/thumbs/result-single.webp": {
+      "bytes": 8848,
+      "sha256": "6a0aff4433599c104a76bb1905f6b62f543dd676f15b6c8d9e60826f35caeb2b"
+    },
+    "screen-gallery/thumbs/ritual-placed.webp": {
+      "bytes": 6766,
+      "sha256": "f20ab96c34ecce9271b663867517511d3881c24a1d1de4c53e60952cf69fba45"
+    },
+    "screen-gallery/thumbs/roulette-table-reservation.webp": {
+      "bytes": 9436,
+      "sha256": "112c0d9e03e9d6dd6d95ae328e210c1364faecdbc2154a4495518e4c4c1dca4d"
+    },
+    "screen-gallery/thumbs/shared_turn.webp": {
+      "bytes": 10578,
+      "sha256": "8da7e065b9895acee85c3bc03c22565c51660d6de96c35eb3dfa39022c5cc68d"
+    },
+    "screen-gallery/thumbs/shop.webp": {
+      "bytes": 14892,
+      "sha256": "7dca117ad6b0dd26a19b34941ff1c044865499fd649355e55fdb6d402f3e9815"
+    },
+    "screen-gallery/thumbs/single-gamble-input.webp": {
+      "bytes": 9064,
+      "sha256": "3359419d77c400bbf0b2fa3978769da6340edbd4a6351f1e8b2743d80d4fb50e"
+    },
+    "screen-gallery/thumbs/single-roulette-result.webp": {
+      "bytes": 6170,
+      "sha256": "f99d89722399e0843c8f3c82d58e801ff0455e5859b2f94c1b3bf949be0aef98"
+    },
+    "screen-gallery/thumbs/site-slots-placement.webp": {
+      "bytes": 14658,
+      "sha256": "37acc8218e41f5b246109d3b19591a827fe66fe831b09b5747a7808862eb41e1"
+    },
+    "screen-gallery/thumbs/skill-picks.webp": {
+      "bytes": 10330,
+      "sha256": "77f23ae2c34231f7c23341207a1317ba4d9fa3bfadf28a427549c275f4298c41"
+    },
+    "screen-gallery/thumbs/sound.webp": {
+      "bytes": 9814,
+      "sha256": "75133fe0ed0e721ab54cbbd18be4daa180d648fbe110a975b3cc56bbe3a5a38a"
+    },
+    "screen-gallery/thumbs/stances.webp": {
+      "bytes": 12440,
+      "sha256": "b7903ddca8d3f32ef5f43f9db3ded56dfbc02371c711e84a224ce53e249a8cad"
+    },
+    "screen-gallery/thumbs/supply.webp": {
+      "bytes": 11286,
+      "sha256": "e07a16b7bf14181de13387b4a4f440c336f6e7ae6ac325797ae3f2ca28e6056f"
+    },
+    "screen-gallery/thumbs/tactical-change.webp": {
+      "bytes": 21162,
+      "sha256": "95dd71fcd1aabaeaa05ecb076cde72d680a238d7cb196138ac9ac47198ef2dae"
+    },
+    "screen-gallery/thumbs/tactical-dock.webp": {
+      "bytes": 22796,
+      "sha256": "958eed7465ed170be58cae994cf8feb9110b9108aed38e6504336a60ce233f99"
+    },
+    "screen-gallery/thumbs/tactical-traps.webp": {
+      "bytes": 21186,
+      "sha256": "f4bdd1e24876611cfb3e126ea9a68772e148f74caab316913d8a1ddb830b81b6"
+    },
+    "screen-gallery/thumbs/tarot-pick.webp": {
+      "bytes": 10450,
+      "sha256": "5c4c758a0b80e75b74b189c68562ece464b6bde50a8ad8cb47d2b428b5704807"
+    }
+  }
+}

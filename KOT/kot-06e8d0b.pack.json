@@ -1,0 +1,21 @@
+{
+  "bytes": 149063484,
+  "sha256": "e1475d48cc0686e8db91375d0b2a4dc879643a2b624184c38cf7fb7f7e622a92",
+  "files": [
+    {
+      "name": "kot-06e8d0b.pck.part0",
+      "bytes": 50331648,
+      "sha256": "a8af4f4f1319c778deeac2253e1bcc484b6a3d7e4c5a8b778d8f9cbdab60249c"
+    },
+    {
+      "name": "kot-06e8d0b.pck.part1",
+      "bytes": 50331648,
+      "sha256": "f4857b0ef9e5f217bcd31e96fbdb882e135cdb35d83da82de280580b697d2ef8"
+    },
+    {
+      "name": "kot-06e8d0b.pck.part2",
+      "bytes": 48400188,
+      "sha256": "4206325ad16eaef1f9be5d8048219078a0bd8b030287e8f719beca53350390e2"
+    }
+  ]
+}
