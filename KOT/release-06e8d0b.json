@@ -39,8 +39,8 @@
       "sha256": "3b208ff538af926586ff0d794d8bb9bea7745124cd9d16a7fd105e841a18d838"
     },
     "guide/assets/guide.woff2": {
-      "bytes": 91736,
-      "sha256": "21e5a99346bc6805c2a4d0132e2a12d8da7894b585bcdc07ab80780b68377713"
+      "bytes": 92056,
+      "sha256": "a92496ca2ed588a093342505b477a2a9d47991819fa0ecd1d6cd9c3c911b6d71"
     },
     "guide/assets/hud.png": {
       "bytes": 272870,
@@ -99,16 +99,16 @@
       "sha256": "2a9eb194bcb9a94e1d22919f7c31e209f5bd4dc059c7ac3f104f419de10190aa"
     },
     "guide/guide.css": {
-      "bytes": 8915,
-      "sha256": "28949fd7f4ea0a7f60ec7c91a75c10ad6e4bfb6c3c3fc33eb8a020cc13fcac4b"
+      "bytes": 9050,
+      "sha256": "03e13db12910d467f8021404e7f583c63a54423b472a41c6064c0217ffc96c1e"
     },
     "guide/guide.js": {
       "bytes": 17686,
       "sha256": "50f95ecde4c2ffdac489b906911aaab4defae13716181ee377630f28c9aad184"
     },
     "guide/index.html": {
-      "bytes": 8591,
-      "sha256": "da28e27e165c5fe3617b409dd78e9bb843a05be2c5c385d8e7b2bca953c52b45"
+      "bytes": 8700,
+      "sha256": "844a1b145b8810a28bccdb75195384ce1edc30ac3b09a5d31dc5b6eb8ca6b661"
     },
     "index.html": {
       "bytes": 28528,
@@ -697,6 +697,923 @@
     "screen-gallery/thumbs/tarot-pick.webp": {
       "bytes": 10450,
       "sha256": "5c4c758a0b80e75b74b189c68562ece464b6bde50a8ad8cb47d2b428b5704807"
+    },
+    "guide/glossary/catalog.json": {
+      "bytes": 247091,
+      "sha256": "47d10aad421fab10aaf748dbbae458d0751d0945e6bbfc2bc47f8e16c0282f12"
+    },
+    "guide/glossary/glossary.css": {
+      "bytes": 2953,
+      "sha256": "0e94962ac74c271e789e97b1252c9dda1064eaf06d3cec4e0554fcd2d8dac1fe"
+    },
+    "guide/glossary/glossary.js": {
+      "bytes": 6809,
+      "sha256": "b85413f41e8b0feab057687b14224ef8e221439c0bfc1ee3c54ae40c98e671ac"
+    },
+    "guide/glossary/icons/006cbfcd175e7dfd4a678fa0db43cfdb.png": {
+      "bytes": 9364,
+      "sha256": "29e1f08eb3674f80c4e4763a92f62f73ac98525195557f745fda3ec31d79c8b0"
+    },
+    "guide/glossary/icons/04c3c3098052949306a06a6893245ee9.png": {
+      "bytes": 6261,
+      "sha256": "723b885da7d80149539786e9c840a263ff15a1c09abbfecc3674193fb0046383"
+    },
+    "guide/glossary/icons/05a4e3131454b9c3377739ebfc8f725f.png": {
+      "bytes": 702,
+      "sha256": "dbd851ae17fe06f8b367879026a9811d142580c094b7aeafb54aeb45b0cd6a4c"
+    },
+    "guide/glossary/icons/05cfc5217b8435b728ef9ca2d2ae811b.png": {
+      "bytes": 3141,
+      "sha256": "c359b39e5cef8cd4d6af6d143b48e25b13c72e8f15892035bae7e873c1040c61"
+    },
+    "guide/glossary/icons/0705f12ea14a55ff3f14cb770f91aceb.png": {
+      "bytes": 22191,
+      "sha256": "39aa74999f4c05bb66b0a3caef1f7df9eacc39ee713362f5c98fc42b05fcf3e4"
+    },
+    "guide/glossary/icons/07e977deb8a53682edf69111614cb23c.png": {
+      "bytes": 5073,
+      "sha256": "1749689d2674262d3ca6cb3d25f3e417e9610cb32021dc2ef24316269e2de291"
+    },
+    "guide/glossary/icons/0816347233cd0cc4e4583c55765562a3.png": {
+      "bytes": 20547,
+      "sha256": "8cd8348d07033939b112480418990f324221c8fb5922b57a39674a64c754b759"
+    },
+    "guide/glossary/icons/08d0361e08fe8551aa1aba05990ba775.png": {
+      "bytes": 5094,
+      "sha256": "ac96f1dc249cc55fe863f35e36fcc175b3492f5566b09ba4e801b87e34856187"
+    },
+    "guide/glossary/icons/0ae4f81063c7d8b58f3541c2a039e1ad.png": {
+      "bytes": 1244,
+      "sha256": "fda1be99531de7758d8b69ec109bf6bd309338a32acb16b0292001d80442eb09"
+    },
+    "guide/glossary/icons/0db6e82499180b3a0539066a6a1a7ab3.png": {
+      "bytes": 29130,
+      "sha256": "dab0538a27a19aadf53dafcb4959a32cf7b61fcd67db5bd85427c5c98a67edfc"
+    },
+    "guide/glossary/icons/0f2707cf29832f392e46496632b07f83.png": {
+      "bytes": 6139,
+      "sha256": "7eaed71f09d1a1a48f882932ae4241b528bafc989547930723feaba2e7d83b1f"
+    },
+    "guide/glossary/icons/100ed547a4561bf7b03bbae7233d5003.png": {
+      "bytes": 1283,
+      "sha256": "d8291376106a83ba96d46a6f9f848d24b98b31b37c47869282acc383be200565"
+    },
+    "guide/glossary/icons/10d17645d5da9b17dc0a38b12d4ae27f.png": {
+      "bytes": 4358,
+      "sha256": "837a850140b5ad4f529c4633a7e5430adfa0cf100224a765726df52dde844b7e"
+    },
+    "guide/glossary/icons/1194fb5cecb6d6a820c070ece3c9c512.png": {
+      "bytes": 17235,
+      "sha256": "730e55c108e9dcc1a1a6f092b7a884d9e74760127f34f1bc7c00a68e824dd910"
+    },
+    "guide/glossary/icons/11fc8c7466edccfa4f0382b39eb6e47c.png": {
+      "bytes": 3750,
+      "sha256": "0c6d33ee4b66ea7d04f33349c58f1aaac57e42d64197d6e57d00d32d42dfedb8"
+    },
+    "guide/glossary/icons/14f032306b53dad775b52e056b94d8a7.png": {
+      "bytes": 19804,
+      "sha256": "68cc26a8b014a6d9443415c97affbd8ce736434b1ac33fbb81fffcfe1e66675b"
+    },
+    "guide/glossary/icons/151c4adc8fe1e1d0ac763a7553033c79.png": {
+      "bytes": 21958,
+      "sha256": "bb91510575fbe404a86b52fce341c9fb5e2700a173f3d0794be618b1efb772d1"
+    },
+    "guide/glossary/icons/15e8b3657f6bb1bcf9b4dd7b099699b3.png": {
+      "bytes": 19763,
+      "sha256": "b3e046b99ba8bccad9383e89af344a76bc67f3dc8dd85fddfaf264fc40e0be13"
+    },
+    "guide/glossary/icons/173630bb4f04a7ba572714e668197061.png": {
+      "bytes": 26101,
+      "sha256": "3760ac4dad48da800fb0e2c0885ac6227b6a0964f8a934eb51e897363d9a94eb"
+    },
+    "guide/glossary/icons/19e7a9062bdfc86eaa32aeecdfe5a440.png": {
+      "bytes": 1054,
+      "sha256": "8e0c9114cdb2514b8cec99b1c2c5889eb1936a56e74fc6caa687e24570539e87"
+    },
+    "guide/glossary/icons/1adfa1f5413e17c8017f5982c744cb6e.png": {
+      "bytes": 1226,
+      "sha256": "f754157821071faeb4fec1a85a16475bad596171710dd96fe7143ff061795aa3"
+    },
+    "guide/glossary/icons/1b0d979bf7adf5e983918365c19855d8.png": {
+      "bytes": 850,
+      "sha256": "5f8544fdcd595879d6e1a8718f5b0c84cfbbfeabb297e16be65c1d8599e382a6"
+    },
+    "guide/glossary/icons/1e23e8d2661a583ace6db7782c71c270.png": {
+      "bytes": 5718,
+      "sha256": "3ae1e831f751036a6b700efb563447e3963db14255d676b9643b4981f265950e"
+    },
+    "guide/glossary/icons/1e6a6423b67b630bd95767f085d86763.png": {
+      "bytes": 18123,
+      "sha256": "756e5da04225e56fbe11ff5a771104356676f44dcf206c26949708e5b41ac09e"
+    },
+    "guide/glossary/icons/1feb275a2c5f5ae47941f74cfa9a2ea5.png": {
+      "bytes": 20208,
+      "sha256": "3c805fe0393adb64032abacbb40ce4509b9659b21d1fdfee1bc6566d694d1270"
+    },
+    "guide/glossary/icons/21291d5036c80ba880020c87aaffc4d0.png": {
+      "bytes": 4538,
+      "sha256": "80f0d4b08ef28225cdc0a7333c5796f9632552a86e822ab13de6f203d2b18a44"
+    },
+    "guide/glossary/icons/22078a3f3ce7356ae22e0f2db16bc811.png": {
+      "bytes": 1076,
+      "sha256": "e83a75265cedd76ef64475993265e40e6f0cd40c2ce2f1971d4f283c6ac0f224"
+    },
+    "guide/glossary/icons/223f2f6a61babecf9f6708adc40432db.png": {
+      "bytes": 1140,
+      "sha256": "8c97c73e737340ae881fb1bc14c0cfe9637e2c18f00eef6c3b56d538a9a5688f"
+    },
+    "guide/glossary/icons/22e8b305838a2f10f58ecd4a25c6ed92.png": {
+      "bytes": 5125,
+      "sha256": "ffa4a45b5ba1d1da181cc6c81f7aa82ff2cc0e9e7371e96773f0a967429c6836"
+    },
+    "guide/glossary/icons/23195246d94edbf5fc5dd833c1553a42.png": {
+      "bytes": 2465,
+      "sha256": "42ceae02cb149bbe143024e26849d1eb425cf6b81f4bfb5a16eef4a62df54079"
+    },
+    "guide/glossary/icons/23a9a7e4fe2097f55c184664991d431d.png": {
+      "bytes": 772,
+      "sha256": "2ec0a2ef7c20977271291da98b94edfabec017fe4112d115411cb6e592d75735"
+    },
+    "guide/glossary/icons/2548f1f535e7032746b38f04c44e814a.png": {
+      "bytes": 1139,
+      "sha256": "3c0c39320087e2e660b7b2c65c7d5558b741f760285aed176a7d575c88ec3ad3"
+    },
+    "guide/glossary/icons/257355837c9ca437c1014f819f2253b0.png": {
+      "bytes": 16403,
+      "sha256": "be35b73587ebc3ac4226008039b62179dda415208a877725de61af40eae37c84"
+    },
+    "guide/glossary/icons/2652bffcff1ed6d5d0d0a5cdb609095f.png": {
+      "bytes": 23221,
+      "sha256": "8a14aab8bf4a23f6840499657171bc84f73781cd6f017d56e2cfb6e99f4b17a0"
+    },
+    "guide/glossary/icons/28b37efc793b8177e03c139fb2645ff4.png": {
+      "bytes": 4049,
+      "sha256": "263cbfe1880531013035f693ac61ae5548141c46d3b6a1382daae83ebd6de11e"
+    },
+    "guide/glossary/icons/2a1bbc2445a31ff7757a79fb00dd35db.png": {
+      "bytes": 7228,
+      "sha256": "b0eebc1f97e1eb0439cdade480173fc2e60fa8fdfd4ceafca23d4ed4788bd4d3"
+    },
+    "guide/glossary/icons/2b02aa5f717512ea2f462b0e737ddeec.png": {
+      "bytes": 1155,
+      "sha256": "8d7edaf2dfa7f7aba8a6542671da4186e9825f2709cfa44a609a75d3f5a02030"
+    },
+    "guide/glossary/icons/2e5928c5399cc3d5b6ab8bbb2e7762b2.png": {
+      "bytes": 18618,
+      "sha256": "496d77277ccc6a35b2a96ee723c51a83615e80cb7beaea4f9f36975b6e3f7fb2"
+    },
+    "guide/glossary/icons/300369cd53dac559663180ec0cbbd0ef.png": {
+      "bytes": 22429,
+      "sha256": "9a873005ee5a80c4a9f9cf0934690a23b3891273afe1a5bd444aeabaf605e5f6"
+    },
+    "guide/glossary/icons/30728903a27eddc7b9f9de6724fedab2.png": {
+      "bytes": 18203,
+      "sha256": "c3440c24ea6f5e2fcf21dd4ab9d5fa98f0629edbbda5043c7c7a6a6a11a85ea3"
+    },
+    "guide/glossary/icons/3179df8c8c8a8ec229acfeaa2d0c39d5.png": {
+      "bytes": 4161,
+      "sha256": "0c264ff1cfbfbc560511dcfbce68b13be6a2f8baf249cf7f6f5928deaab9c8ae"
+    },
+    "guide/glossary/icons/318853ea2ce60fa6327ea2e465ae0d45.png": {
+      "bytes": 34541,
+      "sha256": "b827599cc5a10ca3948a8eb658405d0d35fd856acb4dbadd853fb57c49468b82"
+    },
+    "guide/glossary/icons/3261c073aecf051bd4610708c6709cb1.png": {
+      "bytes": 25017,
+      "sha256": "6e9c8a2db8080c4151b200785b90aec9beb2205a69d71c9ac09496f2f654e4ed"
+    },
+    "guide/glossary/icons/333d9092774059b4050af074c62860d3.png": {
+      "bytes": 19144,
+      "sha256": "b8f1f50b5152182627f7bb2b3dfa6f41df910dfbd170f1850372e40a325ded4c"
+    },
+    "guide/glossary/icons/34ea541952d371ca4564f29696750486.png": {
+      "bytes": 762,
+      "sha256": "af3f3868990dae7b4cd93e146bcaba2278041a9b78634084ca8d45e1db9500f4"
+    },
+    "guide/glossary/icons/35eeb2841f77b0f882e1d35588cf2cf4.png": {
+      "bytes": 17980,
+      "sha256": "1b744c0eba80a052fe18cabcae9d21fced033b6b1db5bf6b062fab6f30e99aae"
+    },
+    "guide/glossary/icons/36fc5604dfda5976da5f76bdb7a62c4a.png": {
+      "bytes": 22570,
+      "sha256": "64014c690befa079debf88a3ef8039fd82b0913155cbf0c095f61d3e9c090b64"
+    },
+    "guide/glossary/icons/378e1d946070dffdce40e0ae9f8625ad.png": {
+      "bytes": 608,
+      "sha256": "6040aa63ad27ed0bdff85e39b100b1ad9032f96bf4415e1e26e44b40a66936c6"
+    },
+    "guide/glossary/icons/383dc502dab0483af69a02414352f5fa.png": {
+      "bytes": 1627,
+      "sha256": "b2a603c07b6b70257241e0d37fc01d47deb3e1bfe491ed023f2d2f3254b4bf88"
+    },
+    "guide/glossary/icons/39df3fe3b5c810acb7c645c07590e1a0.png": {
+      "bytes": 1410,
+      "sha256": "c7eba6788f40f9e0710361351a6fc8ce9a20ffd14fc420c1d77615f780f6ba4a"
+    },
+    "guide/glossary/icons/3ac2e76668599ad39831b530db3aa03a.png": {
+      "bytes": 931,
+      "sha256": "c59317322cd16ffd8bfbbbfed53874da252a47c7419333af8d4f295e8396fd0f"
+    },
+    "guide/glossary/icons/3affe8ccabae5fb151e19627699d51e8.png": {
+      "bytes": 6013,
+      "sha256": "27cdb65e48f2f2b27e5e367cc7b234255a2774a996488c59f04082f6dec01373"
+    },
+    "guide/glossary/icons/3c77c68d5d663bdb3c0c06a7e26eb9d9.png": {
+      "bytes": 18273,
+      "sha256": "c6568b86234f43a91e065d084bec859cb9b0850cee00d5bd92008b3a77769ac4"
+    },
+    "guide/glossary/icons/3c8981dcc7081145fa647d99d68bc7d7.png": {
+      "bytes": 936,
+      "sha256": "fa7b8567eb5f713ddca7ba13551fd0ce895d22a7ad0ace189d76ed885e14cd6e"
+    },
+    "guide/glossary/icons/3cb90615a19065bbd1c5bfc17e1db3b2.png": {
+      "bytes": 22439,
+      "sha256": "889b202c18d5180fda53cb00362f6282ad44af37fc49477be37d6dee0880bb45"
+    },
+    "guide/glossary/icons/3cc51c6eeb60547408f02daebd5d5ae2.png": {
+      "bytes": 17452,
+      "sha256": "3dadb1a277374408c95782b83b9aff21735a8f3a046272d87056bba6d2fbbb91"
+    },
+    "guide/glossary/icons/3dc1d9bb4aaede8aff46676450b6a15d.png": {
+      "bytes": 18680,
+      "sha256": "a1a36bc0a804e910484c48bdb882d31be73ded5e6eac848c2a7b66a19a73be70"
+    },
+    "guide/glossary/icons/3ef9edbc5ae8f9de81080502de7adb4d.png": {
+      "bytes": 4057,
+      "sha256": "3371c6a7c27b7808970698bf6431360e1f35e085844e55bddf70807fb446fc68"
+    },
+    "guide/glossary/icons/3f161924bf146cef538c14e25e23ad5a.png": {
+      "bytes": 28509,
+      "sha256": "3726b40cb715e550efe12914b621614642b526cf9372bb6fcde8ad8639a03968"
+    },
+    "guide/glossary/icons/4203c65aae34396296f8809db714283b.png": {
+      "bytes": 22250,
+      "sha256": "7d6e4ab144eaf7ecf42fdeda063ea39a63e9e12ff1652f8c08346f27d6a40665"
+    },
+    "guide/glossary/icons/427d43aee20fef87e4accdd12d494512.png": {
+      "bytes": 15977,
+      "sha256": "ad4e194a26bab02400ad9f9c7c05f74add27905725490a92ea99ecb94e165154"
+    },
+    "guide/glossary/icons/4468b27fc2c35beb2d5d9dc16808c25c.png": {
+      "bytes": 1173,
+      "sha256": "ad20de907ca6ea2c9571b7a8baf4be4eca2eef4d226cafc50225a26f347bb8d9"
+    },
+    "guide/glossary/icons/44a8344dee6e6c8a1d19e415ff93b941.png": {
+      "bytes": 1423,
+      "sha256": "2ba8cea6a0b7c965856021fcaed76815e925d9daa0da6e23bdefac556a176e2a"
+    },
+    "guide/glossary/icons/47b0c88c8fc9037be659e0d328128aee.png": {
+      "bytes": 2501,
+      "sha256": "7a52916bbe5ad917d55c1fb72269d64fe7616e6c4ab8e9148deaa6ed758e8fa2"
+    },
+    "guide/glossary/icons/4890b07714dbc69595dc0cdf792f3095.png": {
+      "bytes": 1452,
+      "sha256": "68a95952e87b8571a2af91011cb9aaa0377f8b5f53eb263934fb72934bbeb9f8"
+    },
+    "guide/glossary/icons/4cb1cc8b77cda35791f993aabef5acfc.png": {
+      "bytes": 956,
+      "sha256": "92bfc261b5f40c0a75cf41984b7911ac026e7af71a0fa15bf6608751a9aa9280"
+    },
+    "guide/glossary/icons/4ce1a7567387d3ad7e121cd6600585dd.png": {
+      "bytes": 21587,
+      "sha256": "c7c02d5d32102ba99cbebfaf37fe075ca99cc9cf5926b0096547c5212329033f"
+    },
+    "guide/glossary/icons/4d08d35281806d033839b9f100130fec.png": {
+      "bytes": 17924,
+      "sha256": "2aa3413cbd887a6b852e5a341270c6b8478b2eecadc321bdfe63456aa3ff66f3"
+    },
+    "guide/glossary/icons/4ee123017399ecf8297f90c5a0e9c519.png": {
+      "bytes": 23402,
+      "sha256": "52c5225618998302b7ebcef3b2261c513a410b2a8d66d2be55e78c5948796f56"
+    },
+    "guide/glossary/icons/4fe5f2940e821631daaefc711972cc9c.png": {
+      "bytes": 4515,
+      "sha256": "f16daca0d4017ef2396de7d49b5e5f77ffd83d8f361ad47ac28abd39864b8dc3"
+    },
+    "guide/glossary/icons/529840e65b83fc86de43bdeef1fcde3b.png": {
+      "bytes": 3185,
+      "sha256": "710ec6997dc3c40aaf3a22dd0b6b4ffd914f1a4ca06052cd9df6ffc4b417b6b0"
+    },
+    "guide/glossary/icons/5374afe712f660c5e50b2c3cedd27baf.png": {
+      "bytes": 24337,
+      "sha256": "89ea1644ea831980d7442e3f93cc546bbb580e607ebb51afefc548938c960258"
+    },
+    "guide/glossary/icons/5492f10057b6a49a4266a429448c1381.png": {
+      "bytes": 1254,
+      "sha256": "2552e230c60a8d33a2480f9c36ae4234d0228e3e150fa01d332e53282d49f6e7"
+    },
+    "guide/glossary/icons/55718ff114fdc9b643582ca5081b8604.png": {
+      "bytes": 21985,
+      "sha256": "8139743f3ca8ee10c33936c9da46e9e1ac8f79bd95e9a49d5949cc3dd5797726"
+    },
+    "guide/glossary/icons/5798c00ccce916269c385cad90dc7d3c.png": {
+      "bytes": 24062,
+      "sha256": "6fc12fba441f9d0f3f11a63c86f179951260f4d8be46ff55a05f5f736b39bcd5"
+    },
+    "guide/glossary/icons/57c150c51534a5c01013a6af69bb6ccb.png": {
+      "bytes": 3870,
+      "sha256": "cc69140155ce433d4a392297d9092d1af190c62566b74573c5ec9736bb390deb"
+    },
+    "guide/glossary/icons/5c8c0d5009fdf1ce7b11b92d7358cc04.png": {
+      "bytes": 16331,
+      "sha256": "f8b7a50a32400843ef0914eba9d3c6f526d42191e4ec9e21c6826571417e45fb"
+    },
+    "guide/glossary/icons/5cedaf2626369be851ed2477e8e501b8.png": {
+      "bytes": 32845,
+      "sha256": "d8a5f855b2632a43f576ca0573cea5c864560e396c4d7aec52a55bed4e7a9dc2"
+    },
+    "guide/glossary/icons/5d313be269b88a6cf8f6fe53ec06ee17.png": {
+      "bytes": 22788,
+      "sha256": "5e63c096a29bc6f9bc27806ee32a681960508131529534f1e0c0204855807df4"
+    },
+    "guide/glossary/icons/5d5f6c78c6da9352ac282d0b1a7c74da.png": {
+      "bytes": 18252,
+      "sha256": "c09419d8aacc2eef326a09409d5a337359591da1a7dc2e780dbe2918bdfea98d"
+    },
+    "guide/glossary/icons/5ddffe3827ef3b7fa29860bc7038b718.png": {
+      "bytes": 16977,
+      "sha256": "9dd06e45fc92a031ce1f6dc25eda636b7cc9a384b603dcb4f2fd3bfcd5e1ef03"
+    },
+    "guide/glossary/icons/5e274893648ee844e72dcf2689cfc8b2.png": {
+      "bytes": 18187,
+      "sha256": "69d66f36a287fbd41e8f70261ad5a36b229a4528d7742c138bf5bf35992a92d8"
+    },
+    "guide/glossary/icons/5f3adbb8bd1a438ea2e68c97f898edf5.png": {
+      "bytes": 978,
+      "sha256": "a5a9170e00d1e9c1acaf7573ab91ee8af0b49a82657b18fc7d922e48cb558c20"
+    },
+    "guide/glossary/icons/5fde3fb1911bfff6e4b8b81cb064e8fa.png": {
+      "bytes": 31227,
+      "sha256": "e511f8e08f54c188817958b00fc7859fc782e1564ec3283ff77eb2aff192f489"
+    },
+    "guide/glossary/icons/5fec2229a285b33a8dd19a19c28f2566.png": {
+      "bytes": 656,
+      "sha256": "093fbf657ac00a5bef51d85c508e06ca3837e098a67174bcb8de0ef215e9e396"
+    },
+    "guide/glossary/icons/629ca3d860fc6d9ee0a628a696575403.png": {
+      "bytes": 21256,
+      "sha256": "55d005cdffef59eb1d61f3bcd209133ee63ec7a860d5543889ef4e1a98241244"
+    },
+    "guide/glossary/icons/62fdf48d6f5a57cf6aee50307803d34f.png": {
+      "bytes": 1176,
+      "sha256": "8dbed5b693d0bd9c011b1ffce709061c51dfe3ae96379f969517910617e63d5b"
+    },
+    "guide/glossary/icons/630c5dcddeb5c4448e00677a8ba3c9aa.png": {
+      "bytes": 20254,
+      "sha256": "3ebffbcb40bc635e3106131e2877b8dcebc849c808d164fca25297807db61c92"
+    },
+    "guide/glossary/icons/6444bb56c1ea0b651f94fb60f3a7a8e7.png": {
+      "bytes": 1479,
+      "sha256": "64d3ba7a02d6db07697d0f1dca13182f663c61d9ffce8733bcb372096197cdb4"
+    },
+    "guide/glossary/icons/649e14caa53ccd7368e97d62d8b19237.png": {
+      "bytes": 800,
+      "sha256": "0ef8ed6a6e960f69aa907bf057d9a6a8ebc1ea8027492e62a5089fa655682622"
+    },
+    "guide/glossary/icons/65837689b7d0a326b941c5278c50b9f4.png": {
+      "bytes": 5928,
+      "sha256": "c577ed1d2a1c12fbcf671d99ba0124060c3b4c087a6169c5fde5d64d7b2e242d"
+    },
+    "guide/glossary/icons/6638a2297171ccf648ffd7c8a0cd721d.png": {
+      "bytes": 11817,
+      "sha256": "f1423d0872eaac4f7644d771e24717d4bd8d8d7686b46ec52389f4390bc4bf9b"
+    },
+    "guide/glossary/icons/669130498928fe0485fdb342a27655c3.png": {
+      "bytes": 3234,
+      "sha256": "801b349947a78207ca9ba197d11f75eebadc01e0d9de2fc7a4462e0f9b746ab4"
+    },
+    "guide/glossary/icons/688749e71d314d87ce2485edcbf64fa8.png": {
+      "bytes": 17783,
+      "sha256": "f9fca7667ec424d4b6ec302051713dffc06f7e9c6534684ad1b10a9a01363a9e"
+    },
+    "guide/glossary/icons/68bed1e1b553dd2ceddc3c1252bebbed.png": {
+      "bytes": 31012,
+      "sha256": "fbc3d52774c5bde3bd7d3657abe6ac9eb83b404d112ec3914038f4fb70ee6cc2"
+    },
+    "guide/glossary/icons/68dcd44cfb338011f86f833f763f5655.png": {
+      "bytes": 27148,
+      "sha256": "a4a647dae0c9f2daaa62484767224a5d93da581e16bce7347c206b0eac27420f"
+    },
+    "guide/glossary/icons/6993146ae8ded6f1d2adffd0f9f68fb7.png": {
+      "bytes": 22917,
+      "sha256": "fd8001159c96fe0a9a965fa63b8567b504c7fec7d93806ac734b23a76b0b0b7c"
+    },
+    "guide/glossary/icons/6ad26e06b0de65d88f2130d87968bce5.png": {
+      "bytes": 17319,
+      "sha256": "b45f4fd4d05182f3c74911f487690a14953ec6509ea6dddcd8e6c03399e6c1c3"
+    },
+    "guide/glossary/icons/6b3daa85bcfb57fc4cdf527a25d353f7.png": {
+      "bytes": 19468,
+      "sha256": "4ab1d610c07feae9179be99ba423256cd753e0107bc6bbe9da1f28f1fc0e0684"
+    },
+    "guide/glossary/icons/6f726e7dcfd92fed7ffd2770cc695fd2.png": {
+      "bytes": 1489,
+      "sha256": "1d9866e51785426a2fd9793625df367c135f2f3e088b3deadcefa802bff4fd00"
+    },
+    "guide/glossary/icons/7019d064388769fa052bfb14c995931c.png": {
+      "bytes": 26214,
+      "sha256": "92e42707094102870d5871704980f9c4de9b46c2a81f6c203b5b11a614bcfcbf"
+    },
+    "guide/glossary/icons/709635e65cf62ecd7f06a83ee02a90de.png": {
+      "bytes": 26204,
+      "sha256": "19828f1834f8d6da764b78d0edf631dbfe76b56eb210a2e09840e73b4c022102"
+    },
+    "guide/glossary/icons/70b2f770f14aa69377fafc3783089764.png": {
+      "bytes": 2922,
+      "sha256": "58961b14a57dd199a87ac204b738b1f7f7333cc5442986f0f49eead309308736"
+    },
+    "guide/glossary/icons/720a71e021bb88f5c7d1c413abcda663.png": {
+      "bytes": 30728,
+      "sha256": "a46ee75b7dff292cb9fa21d8c5a133ff0aa92e3dc3e7d8da8073142e3cc5b790"
+    },
+    "guide/glossary/icons/731f1ae954efeadb509f9573170e04f8.png": {
+      "bytes": 33044,
+      "sha256": "02c1967086ded1b2299c5f3a559a4ce225e26079c86f9ad2ce9b2a332c04b9bf"
+    },
+    "guide/glossary/icons/73b2464a8ef162c81aee51c7ba08555f.png": {
+      "bytes": 1034,
+      "sha256": "96bda3bffeb2d0101567362fe9485157f5b7e98ea44ab3b790ecdaa4a66297a4"
+    },
+    "guide/glossary/icons/75594e70e6b130f3a92cca1f58dd7ba4.png": {
+      "bytes": 8225,
+      "sha256": "6995b02b0a26a383b01730af7bbcfafb58cac59723a49d18e8c0dc191d0edbde"
+    },
+    "guide/glossary/icons/772326d1189294e0803a244d208c70fc.png": {
+      "bytes": 1258,
+      "sha256": "ce50968172292d20ada9907bdf092f726f4008b150ed3a0d7ca77e1af49f1588"
+    },
+    "guide/glossary/icons/7791cfb9ae3c345f9ac8973dc3712962.png": {
+      "bytes": 19660,
+      "sha256": "cd38eee7a2c196dfd6297c85e7e559837a7592952fc0c7292720361ca790fcde"
+    },
+    "guide/glossary/icons/7b0274e9bac168214539ad53a58648a2.png": {
+      "bytes": 4006,
+      "sha256": "76ab688ab0098b8260e680ac1e73f6948d0e41ea304ab8bcf2a6eee824daba0e"
+    },
+    "guide/glossary/icons/7ba72c5b556ad459cf568fda175a98e9.png": {
+      "bytes": 6107,
+      "sha256": "3af064d5710505abc10d1607de84527018c8ef5c9cd3a392df3ff27c2c999221"
+    },
+    "guide/glossary/icons/7f420cbdf39d6754de3471fe1079d53d.png": {
+      "bytes": 3742,
+      "sha256": "747db98603aef64a3d2c8830ba3022ba00fae1db79c02b30d4082ef586a3df8e"
+    },
+    "guide/glossary/icons/7ff75fca5298b7a7848cdb0866f31a0f.png": {
+      "bytes": 17535,
+      "sha256": "6dac1a9c895396be1a3db896b824df150e9250ff7cc5c8ab5b54ebcdf88ec7c4"
+    },
+    "guide/glossary/icons/8119274847e91637ee01711db75a352a.png": {
+      "bytes": 19293,
+      "sha256": "fc1a1b79be32c18e7949d682dff8948bedb221d604db5d8fcb35267adb6eefcf"
+    },
+    "guide/glossary/icons/83e09df9b808e3831412b457286f87d3.png": {
+      "bytes": 5334,
+      "sha256": "b7db15b7bb619f3010ca4697bb4065fb1c96d214bd89d90e24f7408a674c2ee5"
+    },
+    "guide/glossary/icons/842aa754c547dfd3a449389efcdab371.png": {
+      "bytes": 17281,
+      "sha256": "689707e4848f3d92e707271df6b78a98ba36fa19ad787ac1c9d9279a706b9462"
+    },
+    "guide/glossary/icons/85740ec2cfc147e68b51ae47a2e27f5c.png": {
+      "bytes": 1227,
+      "sha256": "f9f690f39a0437a6774b9a54d68416a480047b373d524b8bbecc0ba0e2d68a48"
+    },
+    "guide/glossary/icons/85c2bb80ce7e51fb6af9efed1b6f50a0.png": {
+      "bytes": 877,
+      "sha256": "035c6b5b709728c2b013d60d75e54e9c8741efc009991dab9c89d15d9fbe7d33"
+    },
+    "guide/glossary/icons/86ac48787d4ef3f1792599c21f0eb1e7.png": {
+      "bytes": 1127,
+      "sha256": "b09992f988333ee0f2b763bf5b5fdd1059210e2d9b8cb30fc556edbeb5432efa"
+    },
+    "guide/glossary/icons/8762bf0fad39033b19f271031b545718.png": {
+      "bytes": 20417,
+      "sha256": "e0cc8073af333e47e21578e0c0bfba755719d347f25c00af19251b6c3fca2abf"
+    },
+    "guide/glossary/icons/87c4c15687995318cefb1bcb06af303a.png": {
+      "bytes": 27684,
+      "sha256": "b0cdae76009459745e8ea93f21e177719a875a0204f22bd366db656d7cb527b4"
+    },
+    "guide/glossary/icons/87de444c68f7a2bb2cff12142464ab6c.png": {
+      "bytes": 18606,
+      "sha256": "ce3a6d2d44d1c07d3289d34dacb2adf4578025c629db588be535d46e1a99323e"
+    },
+    "guide/glossary/icons/882c6ccf86989bb30108af7e9cb9c72d.png": {
+      "bytes": 515,
+      "sha256": "eb448734d485a6fac5d4832a0df4af33aab8a72174b0a07331ff62b0a9c4b638"
+    },
+    "guide/glossary/icons/88f0841cfcb89954974ae4566939c2b9.png": {
+      "bytes": 31535,
+      "sha256": "8afe3ae4d2bd77f736ee1af29632086a6a96f8399416749908fd4bc569297091"
+    },
+    "guide/glossary/icons/895e3ecc3e2464dc854f500f69878ed1.png": {
+      "bytes": 6027,
+      "sha256": "dc6a5b3e1daef12f02f22a9799ab002202fb231b1dc523b81e3d8c9861caa7b7"
+    },
+    "guide/glossary/icons/8a14281707426f9f19098e04e6494166.png": {
+      "bytes": 3760,
+      "sha256": "3816cff1345dfbac631a10dc428468a985ecb241e24c97b5a8afeafe7784999f"
+    },
+    "guide/glossary/icons/8a7c209d96c91fb66c4798d4e83d41e3.png": {
+      "bytes": 16073,
+      "sha256": "93fed57144a74ec9f7edc408e38724c4b14512769e573034023469ced4e9e50a"
+    },
+    "guide/glossary/icons/8a8d2a96179816ae5b1316e5440dbf3f.png": {
+      "bytes": 1210,
+      "sha256": "a6a32ee3272e1d9e56b2a15062bb18421716e646c3ad6bc7e110569c1f8a6a40"
+    },
+    "guide/glossary/icons/8bfb19fbc62c57fa7e13c9ad7da8ed05.png": {
+      "bytes": 19920,
+      "sha256": "90bbd004889c8c50069ac831985c78d7979229c3c54042e4fac0fabbb6c4b3b8"
+    },
+    "guide/glossary/icons/8d173256faf41d88e64ea66a7954f093.png": {
+      "bytes": 16904,
+      "sha256": "082ef28cef23b0584c2d09d645c8dbdf19cc96179778dc4e2733959d99e8623a"
+    },
+    "guide/glossary/icons/8ecaa88993d5643215cdc82bb34ef18e.png": {
+      "bytes": 4206,
+      "sha256": "f4b28393f54ce1b95e5083a0c0e6ced86dfe7e85c1ece908761194296f48d795"
+    },
+    "guide/glossary/icons/8f142c5bdd184cef2f4ae400e24a7e32.png": {
+      "bytes": 3848,
+      "sha256": "253df5b8723bc89a1cf185eb28a5baf7581f8bb1312e062994dcc160d7d33c4d"
+    },
+    "guide/glossary/icons/90246e660dabf1b8a35b6a7479829aba.png": {
+      "bytes": 2302,
+      "sha256": "ee150abf297dc0ad22972a57bd1df74dfde94a28f341d4972768d0785d073396"
+    },
+    "guide/glossary/icons/917d33f6e84105c45eff2ac53a2b85bf.png": {
+      "bytes": 3580,
+      "sha256": "d217417a8e205666267fb3435544efcb61485825a44048804d3f4ec0f0960cae"
+    },
+    "guide/glossary/icons/962e38815f8b73ccadb3ff5fba0d33a3.png": {
+      "bytes": 4645,
+      "sha256": "9b1ac2fd2fa1cf06131e645a5c1a5a29e07c5f1ae3d51aad60e1c2ed0bd558ed"
+    },
+    "guide/glossary/icons/964676ea95abebc5d8cfe35dfbb270b3.png": {
+      "bytes": 2904,
+      "sha256": "18a23737f482192f58edfb7971f68176fcfba27a67f9f4098c5d43482d481702"
+    },
+    "guide/glossary/icons/972ceea2ce0abcc9bc337a9d1559eaef.png": {
+      "bytes": 4198,
+      "sha256": "62dd11de1a81925cc56521745d203568263d75d489da9d2abaea143023be4f91"
+    },
+    "guide/glossary/icons/9769234a2035b7a99134b07c9c83c8ec.png": {
+      "bytes": 1066,
+      "sha256": "4994ef13d45da0d6e0d806b99e459fbad94f023b3d501b6bb5ac00214bd06c50"
+    },
+    "guide/glossary/icons/98288d65176ba88bc8aba108b281c4bb.png": {
+      "bytes": 37223,
+      "sha256": "d4bda7ba7b782054130b20ba9b5c9105b318070b98a12b884b10453e5cd44dbd"
+    },
+    "guide/glossary/icons/9b3ccd99ade7cb51e55b718cbf4f8124.png": {
+      "bytes": 27543,
+      "sha256": "e4c417458727290825bfef7f5bc0dae2363b8f6e0efd27e6aa75662acddbe020"
+    },
+    "guide/glossary/icons/9c9a4e044fea86a964f45c8d2797ab0f.png": {
+      "bytes": 876,
+      "sha256": "02c5dd0c30d4de1b1cd88a6528349268713053d026ae8a309b4cef83546ba6c5"
+    },
+    "guide/glossary/icons/9e4f5f1769b3e5f64b5e160dd933f3ad.png": {
+      "bytes": 19583,
+      "sha256": "80249591a065bb34ca4cd989b04f4e121bf43a6c035a34e9bcec1c0d8cc543e6"
+    },
+    "guide/glossary/icons/9e52eb0fa60de8bc90875ab8e553f826.png": {
+      "bytes": 5316,
+      "sha256": "af3414bc7dba29cb2fea575ae875f8097d5a16fabebebd733cc88d72ad906ac2"
+    },
+    "guide/glossary/icons/9e5df0424733f2d7846750379da11467.png": {
+      "bytes": 18801,
+      "sha256": "c1160b9b16ca7ad9d834637db436fa80ba9f9a2d035e8ee12564ccc13ed6401a"
+    },
+    "guide/glossary/icons/9f2e2223b2dcac95874fcb777f123d9c.png": {
+      "bytes": 830,
+      "sha256": "72937e07dce13f0706e30ad0261d51884ab314278cdb352592e2ddcc2fe785de"
+    },
+    "guide/glossary/icons/a0fe48cce76dbca1b0c04687ac809f85.png": {
+      "bytes": 1329,
+      "sha256": "190a5f5060131436819c056161603105f509b6cf001571d8dfcf9278e44403c5"
+    },
+    "guide/glossary/icons/a123f4475f26b85ef190be6447bda370.png": {
+      "bytes": 9656,
+      "sha256": "92a358b25572ddfc9157ccfa6a9acfcf7eaa1de41c01be63e421cccab14c1770"
+    },
+    "guide/glossary/icons/a4fd59a7fcaf807fccfcfaf9acfa824d.png": {
+      "bytes": 22698,
+      "sha256": "b702961ef838912a81fd0b65ada143cdce656502654a4fa196000bfc74b59f2b"
+    },
+    "guide/glossary/icons/a5f7b3d8bf839a809c37a7f74d3ab2f9.png": {
+      "bytes": 21747,
+      "sha256": "4ae6cf52e64d3373422daa6d52e570e682aba2fa3504da15cbf6b08369e2b23a"
+    },
+    "guide/glossary/icons/a6b230e8352dd79aa749af42712cb629.png": {
+      "bytes": 3902,
+      "sha256": "f5dd01c8cf1924b5c1cf2eb553773e6c11ebfb04346cc7ca145cde2bbc4ccd75"
+    },
+    "guide/glossary/icons/a737dbef3bbcc01858b7433b97e1a73d.png": {
+      "bytes": 21974,
+      "sha256": "289dae8b9d2b7fc25fb62241469a5b858f167892421f556b9ab147c3859375e8"
+    },
+    "guide/glossary/icons/a7da51f0d631647f04e148b4b7d48f61.png": {
+      "bytes": 18798,
+      "sha256": "7ced7874a1858be55d585e8cc62428297e2dce65c2a4cbc2893c1ccb3d9e06ee"
+    },
+    "guide/glossary/icons/ab79d968640f460ba7086554c4f2ce54.png": {
+      "bytes": 1183,
+      "sha256": "fd8f8caf17db1171d4719ae820456ecd4cc67a90175c397ebfceff157580547a"
+    },
+    "guide/glossary/icons/ad557cea10ba77822b587bf15f3c0df6.png": {
+      "bytes": 3987,
+      "sha256": "f0f00cc73f6990a5b216096dd6faaf1fd5f04c382f85757d90f36fdb4d77f86e"
+    },
+    "guide/glossary/icons/ad881a19ff002bc45df4a2d9db26d71a.png": {
+      "bytes": 724,
+      "sha256": "8689493a80d989faf54f11a2957b7cf5a9cbb1eccb790e8416dcc75720b4c3f0"
+    },
+    "guide/glossary/icons/b0b9f14ecee6f90ab90f57e11d9386ed.png": {
+      "bytes": 17768,
+      "sha256": "aa6757c7193c7ff198ce8e3e4bc5904e530a7e28f7c8e1ca062b2505e6d0211c"
+    },
+    "guide/glossary/icons/b1655a2434dc77f927c830f1c78b8830.png": {
+      "bytes": 3871,
+      "sha256": "af1f5540d7293f4691daadc038602475399cd6c3616981c053b50e5c85d37068"
+    },
+    "guide/glossary/icons/b279cc38c51845be25b65e3e16935fdc.png": {
+      "bytes": 7866,
+      "sha256": "38752e204cd8d76ac59a9d12a6e5f44f3d46793b058934aeaff938f2601d7ac1"
+    },
+    "guide/glossary/icons/b36c625f475c347b751ba903f020905b.png": {
+      "bytes": 17258,
+      "sha256": "7a2990c6d310132fe35998471d4fb3801dbc70429bbfd78943ad77882ec8d211"
+    },
+    "guide/glossary/icons/b42e3237ad06a6b6e2548e408d903533.png": {
+      "bytes": 2936,
+      "sha256": "5a0427aefdb334853072c4024d94417f2e9793b3cc2328d9895bac8a1c1e8b51"
+    },
+    "guide/glossary/icons/b6a8245277df8eeac39aeb57cfbf862d.png": {
+      "bytes": 3949,
+      "sha256": "97526e43cab91e1d54cff3b4e3d2dbdf3ac7b3e70c155b9e2820009afa87f8c3"
+    },
+    "guide/glossary/icons/b6acbe33e22f7983ba00e48cae05e736.png": {
+      "bytes": 760,
+      "sha256": "df8abbe09541af51c3542ce1cf436342d41dd51af6d305e30d40f329c795a586"
+    },
+    "guide/glossary/icons/badbd50eceb6eeb0941258a410d7af47.png": {
+      "bytes": 8422,
+      "sha256": "edf668da96716a2b9a61a8828f1abbbbb5a041a291e887186ee2f03efaa433f7"
+    },
+    "guide/glossary/icons/bb4bd33a5682b170a8955e1d0a4fc78e.png": {
+      "bytes": 11168,
+      "sha256": "2fa3091f6d58a54d8d36171eb43ef53ad212c09f11d7dd049313ac445bb83b36"
+    },
+    "guide/glossary/icons/bd0d869989c97ddaa292f1e71cfb039b.png": {
+      "bytes": 2833,
+      "sha256": "0dbdf2d2903a1c96d93024f26f7e8f77cc6fc69ca8e3663d7d91838406d81492"
+    },
+    "guide/glossary/icons/bee06c65a1219131c521ad3ae97fbb89.png": {
+      "bytes": 25606,
+      "sha256": "7f71c27d3efdea0a6881b20c2840d5fa8297fc7ac63f818135cbe931f585a0c8"
+    },
+    "guide/glossary/icons/bf9e6fbff308c96986e4b16a38a5f4c0.png": {
+      "bytes": 8474,
+      "sha256": "22a39b521b98ca2c66beaa50b981d6e91bbada66355c85c4141add8a8ac38162"
+    },
+    "guide/glossary/icons/c26dd58a87b5bfc0de952d47832a629b.png": {
+      "bytes": 6034,
+      "sha256": "4f8262f78f7eb93678e98e6a757816daa0daf7d98d3d2ce636621c115d2a2b49"
+    },
+    "guide/glossary/icons/c31158b36bf1a0d83f4b089f773d975d.png": {
+      "bytes": 5261,
+      "sha256": "7f7633ae6cd503a009babc4315a2426af51cdf0eaff77bf85f012d364f2f3793"
+    },
+    "guide/glossary/icons/c611521aa8b271e765368a6a2bb785e6.png": {
+      "bytes": 1228,
+      "sha256": "1e0c5885f65bc1570928e9d672374ce483e877c0448b314caf08a009dc0a1bde"
+    },
+    "guide/glossary/icons/c8240fd1f559811b24936cd5970ee7fd.png": {
+      "bytes": 6988,
+      "sha256": "9d06016c67e672697ea462b8e7a41da2616f98c377676319b0a8f610dbcf16ff"
+    },
+    "guide/glossary/icons/ca335072729974bd777469c6d8ea2a54.png": {
+      "bytes": 6119,
+      "sha256": "3a677dd1350f8d4e233676dbf9fc2c49e8fedb5e5a59ab4d001afef3b6a9642d"
+    },
+    "guide/glossary/icons/ca775bc2b832f41cdfd7514b68cb43ad.png": {
+      "bytes": 4556,
+      "sha256": "8d8fc2bdba9148903cdb1aff7a642c4b3a456b2327468b3a31b25df39e032010"
+    },
+    "guide/glossary/icons/cacf4f57fff6f22eb481cb145fa00210.png": {
+      "bytes": 5943,
+      "sha256": "cb551ee06a9a7bf262a246f6407063bec1ea173bc60e65addd0ef62ba2df2b76"
+    },
+    "guide/glossary/icons/cc5a856e797fb121ad1444db6a309b7f.png": {
+      "bytes": 20650,
+      "sha256": "fe18c55806f9508870220dc9f93e4a2e58116d3d7e6e4a25a17223b5806b7428"
+    },
+    "guide/glossary/icons/cc9baae26da28b0c7a56c6012620d8de.png": {
+      "bytes": 5488,
+      "sha256": "49aa05bdc6107674866d5ddde48917454995757e47c92573999bcb681ed436c0"
+    },
+    "guide/glossary/icons/cda223eef9ac4589d6449887aec0b1b0.png": {
+      "bytes": 29609,
+      "sha256": "05a5eb95cd4d4051cc1884904a9143c123c50aef6740e72e53b257af7190fe0d"
+    },
+    "guide/glossary/icons/cf0803bda24bd0da2da50ada5b2f8088.png": {
+      "bytes": 3454,
+      "sha256": "5c7361cdeaaa371dfd3b93bad051ab3aefd0d59e385dea8bf31e4e0e96d4b87a"
+    },
+    "guide/glossary/icons/cfc7d51c8f77fb781115ac3527edd9da.png": {
+      "bytes": 16676,
+      "sha256": "3c672c1618cd838f7c54182282467fbb585da590ceef8ed602bbb6048dfdd590"
+    },
+    "guide/glossary/icons/d1774cfca981fe6681bd2354526be982.png": {
+      "bytes": 2871,
+      "sha256": "5256d8f61471b8176bbf836243d6a30abe14b1ac888e126c368534dd763d15d8"
+    },
+    "guide/glossary/icons/d23cc5a02a83ffaa867701fe0f62579f.png": {
+      "bytes": 741,
+      "sha256": "147241cca74b6927cfd2e91151e9f3193f05a8d1df58eb46f17a83256117ff73"
+    },
+    "guide/glossary/icons/d2d7de5f01d51d4578eef66327bff4d7.png": {
+      "bytes": 14565,
+      "sha256": "f9308a4ec3f0c398cca76f28148c7cc4f2f3cb1633b395ab061bbd5548f31a81"
+    },
+    "guide/glossary/icons/d37434759426d02035b88e2d47bc6688.png": {
+      "bytes": 6954,
+      "sha256": "095d3b899e42e7830d9a9d14aae570e89633ae5991d7cc86cd482217d05afb0f"
+    },
+    "guide/glossary/icons/d54159dba588e802b74eb60035de60dc.png": {
+      "bytes": 3872,
+      "sha256": "059e484e2f75982e7b56883b73a5006039702e094cb988b7cc0b672df3b22b49"
+    },
+    "guide/glossary/icons/d67a1e535b586fa4207ad03ab4a56dd8.png": {
+      "bytes": 658,
+      "sha256": "8bec0e9a12dbfc46940c9a0877e285bc21dec84151b6695c4a62dc9f23315a38"
+    },
+    "guide/glossary/icons/d84d148c78a3971bebb1652f365232b9.png": {
+      "bytes": 5045,
+      "sha256": "a6b43eb8f063b1fb4bd1677c0bae6f32e1c6c97c328a1e3fa7efd839e2de5dc6"
+    },
+    "guide/glossary/icons/d8e5bbc422886fdf33dea8916bdee54a.png": {
+      "bytes": 25017,
+      "sha256": "6e9c8a2db8080c4151b200785b90aec9beb2205a69d71c9ac09496f2f654e4ed"
+    },
+    "guide/glossary/icons/da1ce688c1d292dd6459028084790d84.png": {
+      "bytes": 1312,
+      "sha256": "5c82e21432f61aed05265dd9331acd2d18c0e402e85c1aefb17dd0204ac5b830"
+    },
+    "guide/glossary/icons/da1f9e0f0118ff4133c1c6328ecae532.png": {
+      "bytes": 3475,
+      "sha256": "2cb4a5bb153f5d101c568df1bb7fcdebf65ccc8fb1c1d0f314b9f3f06057bd0b"
+    },
+    "guide/glossary/icons/da4b3f78216769910f7012f31521a7da.png": {
+      "bytes": 664,
+      "sha256": "3de3442a8d36f7219a3365be976c4559d20bfee026cd45eeaa7deaee343438e2"
+    },
+    "guide/glossary/icons/dad1b3b83e830e69c8c936821cad9957.png": {
+      "bytes": 456,
+      "sha256": "8411cbe879629924ef2f41f01a96cc30cf1eb2dc88ee47b15ffdf2f54db5b961"
+    },
+    "guide/glossary/icons/db1a1255322f193b3ab79eea280d9e8e.png": {
+      "bytes": 704,
+      "sha256": "810cf8a20e31acba79fc8fbf57431a07d489114bdadba5233662df340a063c44"
+    },
+    "guide/glossary/icons/db210a1595b7004f9aa654aa29e16b06.png": {
+      "bytes": 19676,
+      "sha256": "b8894c4356a6999bea00bab9b1de306543d03e46a83f161e17e80421118ada60"
+    },
+    "guide/glossary/icons/dbbb3cb1ddc41ae309bcc5437874ff86.png": {
+      "bytes": 17190,
+      "sha256": "2b71fa70db3edc34d2a4a4e1d92406c5d9ff98a8ae89268da3c484d57da473f1"
+    },
+    "guide/glossary/icons/dc219bf4d18f877d1bc96f3717747202.png": {
+      "bytes": 3555,
+      "sha256": "84b9c3c5ce521a6c664de08f7d7333ff3a2bf05db2c1d1af80c954461e73c53d"
+    },
+    "guide/glossary/icons/dd3c3c9c2e5655977e10e6593f1771e3.png": {
+      "bytes": 1031,
+      "sha256": "26d39c7fabc2ca1c3836c51b9b2058d1b765e77ffa0c5ef57ecb88987ac99ee7"
+    },
+    "guide/glossary/icons/e044d75c0cfa38d239bc3d8bb567bdc8.png": {
+      "bytes": 887,
+      "sha256": "1b93d4a390c1a7dad37f19d97b215a39fa8b2c12d42144c93c3a785f4747450d"
+    },
+    "guide/glossary/icons/e1110285b1fc608e2eecb6462814d446.png": {
+      "bytes": 6580,
+      "sha256": "7c1ed69cff0f57c2f8a30ee0c93a1eac35a8dd5aa378d56c388b4f6a594c280a"
+    },
+    "guide/glossary/icons/e178d95fad1b8bf0f96b74c8824db914.png": {
+      "bytes": 3134,
+      "sha256": "fa43e66a04e657b2f18f50029bd844612c2f1145525f9981ca66fb0c684b13ca"
+    },
+    "guide/glossary/icons/e29149206631b0fadab57f01247aa6a8.png": {
+      "bytes": 15059,
+      "sha256": "3f9fca815617c67ef7855a749ea43e8c7607bb36aa81084756c2ae4e8b90acf3"
+    },
+    "guide/glossary/icons/e2f0de312e59eafe9286245fd7b3b5d3.png": {
+      "bytes": 1041,
+      "sha256": "123fac3187f0182a2cace3dc5c9b7f270f324599192dd5c0119aeb06e42a967f"
+    },
+    "guide/glossary/icons/e4a7cc0eb2c9577dc84b71c427d99f1a.png": {
+      "bytes": 795,
+      "sha256": "819b8359925d462295e09131375948eaaa27f6c56a09fc9b60cea20877d02ed0"
+    },
+    "guide/glossary/icons/e538a882593636888e521be450ee4575.png": {
+      "bytes": 15131,
+      "sha256": "bdd14a5d08d301a6b95db723d4def45fbdc4ecd943644722f30cf15362d4b2be"
+    },
+    "guide/glossary/icons/e8b10a82e22e489f7c675cc5d7d9afe7.png": {
+      "bytes": 33184,
+      "sha256": "11690b48df590f1ee027b2b11a05a0b2c4a4ff52bf7b80118b52f457c41fea36"
+    },
+    "guide/glossary/icons/e918b45e2d8c915d11668a7455edfd1f.png": {
+      "bytes": 1115,
+      "sha256": "ed63fb7d6634c36fce06173640f336a205b00477d083cf5c3c18e96a75094087"
+    },
+    "guide/glossary/icons/e972e6e7956151609858f4152dc45b8f.png": {
+      "bytes": 4558,
+      "sha256": "c71991a79b847dfadb70ea677d4a6612d4873fd85cd580221cc95e5df103558d"
+    },
+    "guide/glossary/icons/ea22e5dca33f709c254094775be9a6a0.png": {
+      "bytes": 3407,
+      "sha256": "f0ca5c2ed229de059851c08415d3679294b4527f94420e74ecd69f46e0d8de13"
+    },
+    "guide/glossary/icons/eb148b70de43cf76f115e123614b92d3.png": {
+      "bytes": 16432,
+      "sha256": "933ce70387a6c12648fe3608396141d980cdc007b8164a36bc67394427b0038d"
+    },
+    "guide/glossary/icons/ec4d33c7b76ee705dab9bd85d3b3d9f5.png": {
+      "bytes": 21416,
+      "sha256": "9fca886ab72ce5eb786bc329b05d7dbd80f1cbe3264aebb72c1a6ebac96f6d11"
+    },
+    "guide/glossary/icons/ec7d7b90315d0afc428910b12ebe84e2.png": {
+      "bytes": 24212,
+      "sha256": "2358e5af72041b161d855719136db80917603f8ac1805edbc7dc1ff234e0e9f5"
+    },
+    "guide/glossary/icons/ecfcf43cb3f5f8f6588632cce98d7679.png": {
+      "bytes": 1066,
+      "sha256": "3ee860d5994bf26f26f745b3499316f8b71090deb02856cf1cad7c9e091c468e"
+    },
+    "guide/glossary/icons/ed8a5bbeef82fc7e06ad132b60d61ddc.png": {
+      "bytes": 21164,
+      "sha256": "c8805bdc178c723707e81782646a9a91bc6db597b58af770847d184f888b7422"
+    },
+    "guide/glossary/icons/eddafd31e1db789dd0464ebb4aaf3e29.png": {
+      "bytes": 5621,
+      "sha256": "a9aaa9f06fd514046d8e767106217e6512059d95a3a2592d83d1b77df09d3350"
+    },
+    "guide/glossary/icons/ef69bd5d28c3bae840611aaebaf1270d.png": {
+      "bytes": 19296,
+      "sha256": "2faf7b14f4d8ea431691ec0e3ac1e4aeacfd452a065e572faf42832c43de946b"
+    },
+    "guide/glossary/icons/f1461b21df9801e39ef1d2171aecc84b.png": {
+      "bytes": 23393,
+      "sha256": "e2039c9bc1c94d60b9cb2c6c5d35fca32d74cdc9638481bfb30b80b4eb0955df"
+    },
+    "guide/glossary/icons/f248885b382302fc337dfb632d83d631.png": {
+      "bytes": 4217,
+      "sha256": "8821a7361170ec4a6e1beb077f21372bb49426e514635107f9fa080e7ddcf149"
+    },
+    "guide/glossary/icons/f33011336f52c070535ed9a3626fcf47.png": {
+      "bytes": 2927,
+      "sha256": "f0cd8bfb06c5cf4b362e4c42bb791dad63bcca35e8a9f00a92618ac9d3d0ca2e"
+    },
+    "guide/glossary/icons/f57be096bb6ed220afc462d8ca16a9f0.png": {
+      "bytes": 3241,
+      "sha256": "59dc7e3517ba2008c9ac22103c63b95f1a2b7119f179fcca4297c708de1e903b"
+    },
+    "guide/glossary/icons/f59f8cfac3740ce8d757da8e4ba7a3da.png": {
+      "bytes": 4999,
+      "sha256": "295552df635da8d1b3033e437b77b872d64c1ca999512f5e1b0d6b77e9136da9"
+    },
+    "guide/glossary/icons/f608c97f3a9551a33e48782597d8630b.png": {
+      "bytes": 889,
+      "sha256": "e2b4e6c93a40d1a7b595886ecda9b0051c364b8f905bf93f8808b82d46c99104"
+    },
+    "guide/glossary/icons/f720809a8a26cfd1d4efcdba52f725fc.png": {
+      "bytes": 2232,
+      "sha256": "f9aa6d934a65210bcac6e5f26e6859bc4e5c451236d26a282a07f5b154b28b25"
+    },
+    "guide/glossary/icons/f985bca70f0e1a1dec83210fdc836db4.png": {
+      "bytes": 32467,
+      "sha256": "adf5fd4ec213574b13a948c14db25aa3576b21f0b2c2f8f795732ef847d0bf63"
+    },
+    "guide/glossary/icons/fb6202655891b49d7c497d216eff5fc2.png": {
+      "bytes": 5657,
+      "sha256": "74e28b7d4a83fd78456af12af692294292bf96c39e07e80ddc920997d5863ba1"
+    },
+    "guide/glossary/icons/fbcc694582e35280cd8c2bdae7e5998a.png": {
+      "bytes": 19178,
+      "sha256": "5fa8b39966e6264e3cd8da2ef39bb12c05b1f759da638fc8edbe249d9dce4068"
+    },
+    "guide/glossary/icons/ffe4bce0084e23a4d5b3b155a3c61b72.png": {
+      "bytes": 1385,
+      "sha256": "ed102f9bcfc9443fdaaf7298e79334dc2ab5f01c9a66c9b0bc93ff6a06a3b2ce"
+    },
+    "guide/glossary/index.html": {
+      "bytes": 1342,
+      "sha256": "3ccaafe7e4fbd8aaebf58abe9ea3bac9262056a0e828d18807d3da9430338cfe"
     }
-  }
+  },
+  "guideSourceCommit": "b9d29359e7e1cf4fa06c979a39fc5010e4e7dceb"
 }

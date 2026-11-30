@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用語・アイテム説明 | Key Or Trap</title>
+<link rel="stylesheet" href="glossary.css">
+<script src="glossary.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">本文へ</a>
+<header><div class="bar"><a class="brand" href="../../../">KEY OR TRAP</a><nav aria-label="サイト内"><a href="../">遊び方ガイド</a><a href="../../">ゲームを開く ↗</a></nav></div></header>
+<main id="content"><h1>用語・アイテム説明</h1>
+<form id="filters" role="search">
+<label>キーワード<input type="search" id="query" placeholder="用語・アイテム名・効果を検索" autocomplete="off"></label>
+<label>種類<select id="category"><option value="">すべての種類</option></select></label>
+<label>効果タグ<select id="tag"><option value="">すべてのタグ</option></select></label>
+<button type="button" id="reset">絞り込みを解除</button>
+</form>
+<p id="status" role="status">用語を読み込んでいます…</p>
+<section id="listing" aria-label="用語一覧"></section>
+<article id="detail" hidden tabindex="-1"></article>
+<noscript>検索とタグの絞り込みにはJavaScriptを有効にしてください。</noscript>
+</main></body></html>
