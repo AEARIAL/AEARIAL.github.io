@@ -55,8 +55,8 @@
   /* ここまでのスタイルを使ってページ本文を描画する。 */
   </style>
   <!-- Webエクスポート時にGodotが生成する内容をこの位置に展開する。 -->
-  <link id="-gd-engine-icon" rel="icon" type="image/png" href="kot-06e8d0b.icon.png" />
-<link rel="apple-touch-icon" href="kot-06e8d0b.apple-touch-icon.png"/>
+  <link id="-gd-engine-icon" rel="icon" type="image/png" href="kot-68eb29e.icon.png" />
+<link rel="apple-touch-icon" href="kot-68eb29e.apple-touch-icon.png"/>
 
 <!-- head 要素の内容をここで閉じる。 -->
 </head>
@@ -140,14 +140,14 @@
     // Godot keeps its normal canvas, 1080p viewport and coordinate calculations.
     // Web画面の起動・操作時、scriptにdocumentのcreateElementの結果（「script」）を保持する。
     const script = document.createElement('script');
-    // Web画面の起動・操作時、scriptの取得元を「kot-06e8d0b.js」に更新する。
-    script.src = 'kot-06e8d0b.js';
+    // Web画面の起動・操作時、scriptの取得元を「kot-68eb29e.js」に更新する。
+    script.src = 'kot-68eb29e.js';
     // Web画面の起動・操作時、scriptのonerrorを引数 を使う処理に更新する。
     script.onerror = () => fail('ゲームを読み込めませんでした。通信状況を確認して再読み込みしてください。');
     // Web画面の起動・操作時、scriptのonloadを引数 を使う処理に更新する。
     script.onload = () => {
-      // Web画面の起動・操作時、設定に{"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"kot-06e8d0b","experimentalVK":true,"fileSizes":{"kot-06e8d0b.pck":149063484,"kot-06e8d0b.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}を保持する。
-      const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"kot-06e8d0b","experimentalVK":true,"fileSizes":{"kot-06e8d0b.pck":149063484,"kot-06e8d0b.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+      // Web画面の起動・操作時、設定に{"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"kot-68eb29e","experimentalVK":true,"fileSizes":{"kot-68eb29e.pck":143846848,"kot-68eb29e.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}を保持する。
+      const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"kot-68eb29e","experimentalVK":true,"fileSizes":{"kot-68eb29e.pck":143846848,"kot-68eb29e.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
       // Web画面の起動・操作時、消失中にEngineのgetMissingFeaturesの結果（項目（threads）を持つデータ）を保持する。
       const missing = Engine.getMissingFeatures({threads: false});
       // Web画面の起動・操作時、条件「消失中の要素数」のとき、以下の処理に進む。
@@ -155,7 +155,7 @@
       // Web画面の起動・操作時、ローカルのゲーム処理にEngineの新しいインスタンスを保持する。
       const engine = new Engine(config);
       // Web画面の起動・操作時、packPartsに値なしを保持する。
-      const packParts = {"bytes":149063484,"sha256":"e1475d48cc0686e8db91375d0b2a4dc879643a2b624184c38cf7fb7f7e622a92","files":[{"name":"kot-06e8d0b.pck.part0","bytes":50331648,"sha256":"a8af4f4f1319c778deeac2253e1bcc484b6a3d7e4c5a8b778d8f9cbdab60249c"},{"name":"kot-06e8d0b.pck.part1","bytes":50331648,"sha256":"f4857b0ef9e5f217bcd31e96fbdb882e135cdb35d83da82de280580b697d2ef8"},{"name":"kot-06e8d0b.pck.part2","bytes":48400188,"sha256":"4206325ad16eaef1f9be5d8048219078a0bd8b030287e8f719beca53350390e2"}]}; // KOT_PACK_PARTS
+      const packParts = {"bytes":143846848,"sha256":"96a922b989f2b3668d47d01b203301ebcfe52dfd30de5e3769b223d8d0f059df","files":[{"name":"kot-68eb29e.pck.part0","bytes":50331648,"sha256":"549a715d11c32b9045eebfb51b9ae168f769c9194afc2bcfe62eddbb97bb4610"},{"name":"kot-68eb29e.pck.part1","bytes":50331648,"sha256":"3d451371a7b4e2485f182218dbe91f8d86766debfaea76abb035983392464819"},{"name":"kot-68eb29e.pck.part2","bytes":43183552,"sha256":"4a9c20d71257402ba36af786a8ae786bfbe2270550465ca2e8cda50c20c77f10"}]}; // KOT_PACK_PARTS
       // Web画面の起動・操作時、startPackedGameの結果（ローカルのゲーム処理・設定・packParts・引数 現在・合計 を使う処理）のthenを実行する。渡す値は引数 を使う処理・fail。
       startPackedGame(engine, config, packParts, (current, total) => {
         // Web画面の起動・操作時、progressにdocumentのgetElementByIdの結果（「progress」）を保持する。

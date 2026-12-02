@@ -14,3 +14,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .guide-nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.guide-nav>a:first-child{color:inherit;text-underline-offset:.2em}
+
+#quick-start,#chapter-menu>summary{display:block;padding:10px 12px;font-weight:700;color:var(--text);cursor:pointer;text-underline-offset:.18em}#quick-start[aria-current]{border-left:3px solid var(--cyan);background:#203949}#chapter-menu>summary{display:list-item}#reader [hidden]{display:none!important}.image-tools{justify-content:flex-end}

@@ -3,9 +3,8 @@
 // $の実行時、$を呼び出す際の引数と処理を定義する。
 const $=id=>document.getElementById(id);
 // ガイドの準備時、操作データを後続処理で設定するために用意する。chapterに0を保持する。手順に0を保持する。expandedに偽を保持する。
-let data,chapter=0,step=0,expanded=false;
+let data,chapter=0,step=0,quick=-1,expanded=false;
 // stripの実行時、stripを呼び出す際の引数と処理を定義する。
-const strip=text=>text.replace(/\[\/?(?:b|color(?:=#[\da-f]+)?)\]/gi,'');
 // escapeの実行時、escapeを呼び出す際の引数と処理を定義する。
 const escape=text=>text.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // richの実行時、richを呼び出す際の引数と処理を定義する。
@@ -31,7 +30,7 @@ function updatePicture(){
   // updatePictureの実行時、Objectのentriesの結果（項目（x・y・幅・高さ）を持つデータ）の各項目について、$の結果（「highlight」）のsetAttributeを実行する。渡す値は名前・値。
   for(const [name,value]of Object.entries({x:x+1.5,y:y+1.5,width:w-3,height:h-3}))$('highlight').setAttribute(name,value);
   // updatePictureの実行時、$の結果（「scene-title」）のtextContentを現在のcaptionに更新する。
-  $('scene-title').textContent=current.caption;
+  $('scene-title').textContent=$('caption').textContent;
   // updatePictureの実行時、$の結果（「scene-description」）のtextContentを（現在の名前 + 「を黄色の枠で示したゲーム画面。画面全体表示へ切り替えられます。」）に更新する。
   $('scene-description').textContent=current.name+'を黄色の枠で示したゲーム画面。画面全体表示へ切り替えられます。';
   // updatePictureの実行時、$の結果（「view-mode」）のtextContentを条件「expanded」に応じて「注目箇所に戻る」または「画面全体を見る」に更新する。
@@ -49,31 +48,41 @@ function render(){
   // 画面を描画するとき、手順を（Numberの結果（parts［1］）、または1 - 1）と0の最大値と（操作データのlessons［chapter］のstepsの要素数 - 1）の最小値に更新する。手順を手順を切り捨てた整数に更新する。
   step=Math.min(Math.max((Number(parts[1])||1)-1,0),data.lessons[chapter].steps.length-1);step=Math.floor(step);
   // 画面を描画するとき、lessonに操作データのlessons［chapter］を保持する。expandedを偽に更新する。
+  quick = parts[0]==='' || parts[0]==='quick'
+    ? Math.min(data.quickStart.length-1, Math.max(0, Math.floor(Number(parts[1]) || 1)-1)) : -1;
+  const slide = data.quickStart[quick];
+  if (slide) { chapter=slide.chapter; step=slide.step; }
   const lesson=data.lessons[chapter];expanded=false;
   // 画面を描画するとき、documentの見出しを（lessonのnav + 「 | 遊び方 | Key Or Trap」）に更新する。
   document.title=lesson.nav+' | 遊び方 | Key Or Trap';
   // 画面を描画するとき、$の結果（「chapters」）のquerySelectorAllの結果（「a」）の各項目について、以下を繰り返す。
-  for(const a of $('chapters').querySelectorAll('a')){if(a.dataset.chapter===String(chapter))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+  for(const a of $('chapters').querySelectorAll('a')){if(!slide && a.dataset.chapter===String(chapter))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
   // 画面を描画するとき、$の結果（「chapter-number」）のtextContentを条件「chapterが操作データのbasicCountより小さい」に応じて（「BASIC GUIDE / 」 + Stringの結果（（chapter + 1））のpadStartの結果（2・「0」））または「ALTAR / REVELATION」に更新する。
+  $('chapter-menu').open=!slide;
+  if(slide) $('quick-start').setAttribute('aria-current','page'); else $('quick-start').removeAttribute('aria-current');
+  $('steps').hidden=Boolean(slide);
+  $('progress').hidden=Boolean(slide);
+  $('chapter-number').hidden=Boolean(slide);
   $('chapter-number').textContent=chapter<data.basicCount?'BASIC GUIDE / '+String(chapter+1).padStart(2,'0'):'ALTAR / REVELATION';
   // 画面を描画するとき、$の結果（「chapter-title」）のtextContentをstripの結果（lessonの見出し）に更新する。
-  $('chapter-title').textContent=strip(lesson.title);
+  $('chapter-title').textContent=slide ? slide.title : lesson.nav;
   // 画面を描画するとき、$の結果（「tarot-note」）の非公開情報をchapterが操作データのbasicCountより小さいに更新する。
   $('tarot-note').hidden=chapter<data.basicCount;
   // 画面を描画するとき、$の結果（「step-count」）のtextContentを（（（「手順 」 + （手順 + 1）） + 「 / 」） + lessonのstepsの要素数）に更新する。
-  $('step-count').textContent='手順 '+(step+1)+' / '+lesson.steps.length;
+  $('step-count').textContent=slide ? (quick+1)+' / '+data.quickStart.length : '手順 '+(step+1)+' / '+lesson.steps.length;
   // 画面を描画するとき、$の結果（「steps」）のreplaceChildrenを実行する。渡す値は...lesson.steps.map((s,i)=>{const a=document.createElement('a');a.href=hash(cha…。
   $('steps').replaceChildren(...lesson.steps.map((s,i)=>{const a=document.createElement('a');a.href=hash(chapter,i);a.textContent=(i+1)+' '+s.name;if(i===step)a.setAttribute('aria-current','step');return a;}));
   // 画面を描画するとき、$の結果（「caption」）のtextContentをlessonのsteps［手順］のcaptionに更新する。
-  $('caption').textContent=lesson.steps[step].caption;
+  $('caption').textContent=slide ? slide.caption : lesson.steps[step].caption;
   // 画面を描画するとき、updatePictureを実行する。
   updatePicture();
   // 画面を描画するとき、$の結果（「変更前の予約」）の操作不可フラグをchapterが0と等しい、かつ手順が0と等しいに更新する。
-  $('previous').disabled=chapter===0&&step===0;
+  $('previous').disabled=slide ? quick===0 : chapter===0&&step===0;
   // 画面を描画するとき、直前にchapterが（操作データのlessonsの要素数 - 1）と等しい、かつ手順が（lessonのstepsの要素数 - 1）と等しいを保持する。
   const last=chapter===data.lessons.length-1&&step===lesson.steps.length-1;
   // 画面を描画するとき、$の結果（「next」）のtextContentを条件「直前」に応じて「最初に戻る」または条件「chapterが5と等しい、かつ手順が（lessonのstepsの要素数 - 1）と等しい」に応じて「祭壇の啓示を見る」または条件「手順が（lessonのstepsの要素数 - 1）と等しい」に応じて「次の章へ」ま…に更新する。
-  $('next').textContent=last?'最初に戻る':chapter===5&&step===lesson.steps.length-1?'祭壇の啓示を見る':step===lesson.steps.length-1?'次の章へ':'次へ';
+  $('next').hidden=quick===data.quickStart.length-1;
+  $('next').textContent=slide ? '次へ' : last?'最初に戻る':chapter===5&&step===lesson.steps.length-1?'祭壇の啓示を見る':step===lesson.steps.length-1?'次の章へ':'次へ';
   // 画面を描画するとき、$の結果（「progress」）のtextContentを条件「chapterが操作データのbasicCountより小さい」に応じて（（（（「基本 」 + （chapter + 1）） + 「 / 」） + 操作データのbasicCount） + 「章」）または「別枠・祭壇の啓示」に更新する。
   $('progress').textContent=chapter<data.basicCount?'基本 '+(chapter+1)+' / '+data.basicCount+'章':'別枠・祭壇の啓示';
   // 画面を描画するとき、$の結果（「details」）のopenを偽に更新する。
@@ -81,7 +90,7 @@ function render(){
   // 画面を描画するとき、$の結果（「rules」）のinnerHTMLを（（（（（（「<p>」 + richの結果（lesson.lead）） + 「</p>」） + lessonのcardsの各項目を変換した一覧のjoinの結果（「」）） + 「<p class="tip">」） + richの結果（lessonのtip）） …に更新する。
   $('rules').innerHTML='<p>'+rich(lesson.lead)+'</p>'+lesson.cards.map(([title,body])=>'<h3>'+escape(title)+'</h3><p>'+rich(body)+'</p>').join('')+'<p class="tip">'+rich(lesson.tip)+'</p>';
   // 画面を描画するとき、$の結果（「complete」）の非公開情報を直前、またはchapterが5と等しい、かつ手順が（lesson.steps.length - 1）と等しいが偽に更新する。
-  $('complete').hidden=!(last||(chapter===5&&step===lesson.steps.length-1));
+  $('complete').hidden=!(last||(chapter===5&&step===lesson.steps.length-1)||quick===data.quickStart.length-1);
   // 画面を描画するとき、$の結果（「reader」）の非公開情報を偽に更新する。$の結果（「loading」）の非公開情報を真に更新する。
   $('reader').hidden=false;$('loading').hidden=true;
   // 画面を描画するとき、$の結果（「reader」）のclassListのremoveを実行する。渡す値は「enter」。$の結果（「reader」）のclassListに「enter」を追加する。
@@ -90,6 +99,7 @@ function render(){
 }
 // 呼び出し時にadvanceの処理を開始する。
 function advance(direction){
+  if(quick>=0){location.hash='#quick/'+(quick+1+direction);return;}
   // advanceの実行時、件数に操作データのlessons［chapter］のstepsの要素数を保持する。
   const count=data.lessons[chapter].steps.length;
   // advanceの実行時、条件「進行方向が0より小さい」のとき、条件「手順が0より大きい」のとき、navigateを実行する。渡す値はchapter・（手順 - 1）。
@@ -107,9 +117,9 @@ $('enlarge').addEventListener('click',()=>{
   // ガイドの準備時、svgに$の結果（「scene」）のcloneNodeの結果（真）を保持する。svgのremoveAttributeを実行する。渡す値は「識別子」。svgのquerySelectorAllの結果（「[id]」）のforEachを実行する。渡す値は引数 e を使う処理。
   const svg=$('scene').cloneNode(true);svg.removeAttribute('id');svg.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
   // ガイドの準備時、svgのremoveAttributeを実行する。渡す値は「aria-labelledby」。svgのsetAttributeを実行する。渡す値は「aria-label」・操作データのlessons［chapter］のsteps［手順］のcaption。
-  svg.removeAttribute('aria-labelledby');svg.setAttribute('aria-label',data.lessons[chapter].steps[step].caption);
+  svg.removeAttribute('aria-labelledby');svg.setAttribute('aria-label',$('caption').textContent);
   // ガイドの準備時、$の結果（「dialog-title」）のtextContentを操作データのlessons［chapter］のsteps［手順］のcaptionに更新する。$の結果（「zoom-host」）のreplaceChildrenを実行する。渡す値はsvg。$の結果（「image-dialog」）のshowModalを実行する。
-  $('dialog-title').textContent=data.lessons[chapter].steps[step].caption;$('zoom-host').replaceChildren(svg);$('image-dialog').showModal();
+  $('dialog-title').textContent=$('caption').textContent;$('zoom-host').replaceChildren(svg);$('image-dialog').showModal();
 // ガイドで使う引数または呼び出しをここで閉じる。
 });
 // ガイドの準備時、$の結果（「close-dialog」）のaddEventListenerを実行する。渡す値は「click」・引数 を使う処理。

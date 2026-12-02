@@ -31,7 +31,7 @@
       <!-- ページを組み立てるとき、svg 要素を配置する。 -->
       <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="16"/><path d="M24 7v4m17 13h-4M24 41v-4M7 24h4m13-10v10l9 6"/><circle cx="24" cy="24" r="2"/></svg>
       <!-- ページを組み立てるとき、span 要素を配置する。 -->
-      <span>KEY OR TRAP<small>夜の盤面を、読み解く。</small></span>
+      <span>KEY OR TRAP</span>
     <!-- a 要素の内容をここで閉じる。 -->
     </a>
     <!-- ページを組み立てるとき、a 要素を配置する。 -->
@@ -43,15 +43,13 @@
     <!-- ページを組み立てるとき、aside 要素を配置する。 -->
     <aside class="sidebar">
       <!-- ページを組み立てるとき、p 要素を配置する。 -->
-      <p class="eyebrow">PLAY GUIDE</p>
       <!-- 「はじめてのガイド」を表示するため、h1 要素を配置する。 -->
       <h1>はじめてのガイド</h1>
       <!-- ページを組み立てるとき、p 要素を配置する。 -->
-      <p class="intro">一言と画面で、操作をひとつずつ。</p>
       <!-- 「chapters」の表示領域として、nav 要素を配置する。 -->
-      <nav id="chapters" aria-label="ガイドの章"></nav>
+      <a id="quick-start" href="#quick/1">基本の4枚</a>
+      <details id="chapter-menu"><summary>章から探す</summary><nav id="chapters" aria-label="ガイドの章"></nav></details>
       <!-- ページを組み立てるとき、div 要素を配置する。 -->
-      <div class="side-note"><span class="note-line"></span>ゲーム内の「遊び方」と同じ内容です。<br>気になる章から読めます。</div>
     <!-- aside 要素の内容をここで閉じる。 -->
     </aside>
     <!-- 「main」の表示領域として、main 要素を配置する。 -->
@@ -69,7 +67,7 @@
         <!-- 「steps」の表示領域として、nav 要素を配置する。 -->
         <nav id="steps" aria-label="この章の手順"></nav>
         <!-- 「caption」の表示領域として、div 要素を配置する。 -->
-        <div class="caption-row"><h3 id="caption" aria-live="polite"></h3><span class="focus-key"><i></i>注目するところ</span></div>
+        <div class="caption-row"><h3 id="caption" aria-live="polite"></h3></div>
         <!-- ページ表示時に画像と対応する説明を並べる。 -->
         <figure class="visual">
           <!-- 「scene」の表示領域として、svg 要素を配置する。 -->
@@ -83,7 +81,7 @@
           <!-- svg 要素の内容をここで閉じる。 -->
           </svg>
           <!-- 「view-mode」の表示領域として、figcaption 要素を配置する。 -->
-          <figcaption class="image-tools"><span>実際のゲーム画面</span><div><button id="view-mode" type="button" aria-pressed="false">画面全体を見る</button><button id="enlarge" type="button">画像を拡大</button></div></figcaption>
+          <figcaption class="image-tools"><div><button id="view-mode" type="button" aria-pressed="false">画面全体を見る</button><button id="enlarge" type="button">画像を拡大</button></div></figcaption>
         <!-- figure 要素の内容をここで閉じる。 -->
         </figure>
         <!-- 「previous」の表示領域として、div 要素を配置する。 -->
@@ -91,7 +89,7 @@
         <!-- 「details」の表示領域として、details 要素を配置する。 -->
         <details id="details"><summary>詳しいルールを読む <span>条件・費用・例外</span></summary><div id="rules"></div></details>
         <!-- 「まずは、盤面に触れてみよう。」を表示するため、section 要素を配置する。 -->
-        <section id="complete" class="complete" hidden><p class="eyebrow">READY TO PLAY</p><h3>まずは、盤面に触れてみよう。</h3><p>ゲームを開き、シングルプレイかマルチプレイで対戦を始められます。</p><a class="play" href="../" target="_blank" rel="noopener">ゲームを開く ↗</a></section>
+        <section id="complete" class="complete" hidden><a class="play" href="../" target="_blank" rel="noopener">ゲームを開く ↗</a></section>
       <!-- div 要素の内容をここで閉じる。 -->
       </div>
       <!-- ページを組み立てるとき、noscript 要素を配置する。 -->
